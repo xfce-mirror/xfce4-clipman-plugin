@@ -43,6 +43,7 @@ typedef struct _ClipmanCollectorPrivate
   gboolean persistent_primary_clipboard;
   gboolean history_ignore_primary_clipboard;
   gboolean enable_actions;
+  gboolean plain_text_only;
   gboolean inhibit;
 } ClipmanCollectorPrivate;
 
@@ -62,6 +63,7 @@ enum
   PERSISTENT_PRIMARY_CLIPBOARD,
   HISTORY_IGNORE_PRIMARY_CLIPBOARD,
   ENABLE_ACTIONS,
+  PLAIN_TEXT_ONLY,
   INHIBIT,
 };
 
@@ -92,6 +94,50 @@ static void
 cb_request_text (GtkClipboard *clipboard,
                  const gchar *text,
                  ClipmanCollector *collector);
+
+
+
+/*
+ * Private methods
+ */
+
+static void
+_clipman_collector_strip_formatting (ClipmanCollector *collector,
+                                     GtkClipboard *clipboard,
+                                     const gchar *text)
+{
+  GdkAtom *targets;
+  gint n_targets;
+  gboolean rich_text = FALSE;
+
+  if (!collector->priv->plain_text_only || !WINDOWING_IS_X11 ())
+    return;
+
+  if (!gtk_clipboard_wait_for_targets (clipboard, &targets, &n_targets))
+    return;
+
+  /* Leave images and files alone, they would be lost otherwise */
+  if (!gtk_targets_include_image (targets, n_targets, FALSE)
+      && !gtk_targets_include_uri (targets, n_targets))
+    {
+      for (gint i = 0; i < n_targets && !rich_text; i++)
+        rich_text = targets[i] == gdk_atom_intern_static_string ("text/html")
+                    || targets[i] == gdk_atom_intern_static_string ("text/rtf")
+                    || targets[i] == gdk_atom_intern_static_string ("text/richtext")
+                    || targets[i] == gdk_atom_intern_static_string ("application/rtf");
+    }
+  g_free (targets);
+
+  if (!rich_text)
+    return;
+
+  if (clipboard == collector->priv->default_clipboard)
+    collector->priv->default_internal_change = TRUE;
+  else
+    collector->priv->primary_internal_change = TRUE;
+
+  gtk_clipboard_set_text (clipboard, text, -1);
+}
 
 
 
@@ -195,7 +241,8 @@ cb_clipboard_owner_change (ClipmanCollector *collector,
       if (collector->priv->add_primary_clipboard
           || collector->priv->persistent_primary_clipboard
           || !collector->priv->history_ignore_primary_clipboard
-          || collector->priv->enable_actions)
+          || collector->priv->enable_actions
+          || collector->priv->plain_text_only)
         {
           g_clear_handle_id (&collector->priv->primary_clipboard_timeout, g_source_remove);
           collector->priv->primary_clipboard_timeout =
@@ -245,6 +292,8 @@ cb_request_text (GtkClipboard *clipboard,
 
       return;
     }
+
+  _clipman_collector_strip_formatting (collector, clipboard, text);
 
   if (clipboard == collector->priv->default_clipboard)
     {
@@ -391,6 +440,13 @@ clipman_collector_class_init (ClipmanCollectorClass *klass)
                                                          DEFAULT_ENABLE_ACTIONS,
                                                          G_PARAM_CONSTRUCT | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
 
+  g_object_class_install_property (object_class, PLAIN_TEXT_ONLY,
+                                   g_param_spec_boolean ("plain-text-only",
+                                                         "PlainTextOnly",
+                                                         "Strip formatting from copied and selected text",
+                                                         DEFAULT_PLAIN_TEXT_ONLY,
+                                                         G_PARAM_CONSTRUCT | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+
   g_object_class_install_property (object_class, INHIBIT,
                                    g_param_spec_boolean ("inhibit",
                                                          "Inhibit",
@@ -475,6 +531,10 @@ clipman_collector_set_property (GObject *object,
       priv->enable_actions = g_value_get_boolean (value);
       break;
 
+    case PLAIN_TEXT_ONLY:
+      priv->plain_text_only = g_value_get_boolean (value);
+      break;
+
     case INHIBIT:
       priv->inhibit = g_value_get_boolean (value);
       break;
@@ -508,6 +568,10 @@ clipman_collector_get_property (GObject *object,
 
     case ENABLE_ACTIONS:
       g_value_set_boolean (value, priv->enable_actions);
+      break;
+
+    case PLAIN_TEXT_ONLY:
+      g_value_set_boolean (value, priv->plain_text_only);
       break;
 
     case INHIBIT:

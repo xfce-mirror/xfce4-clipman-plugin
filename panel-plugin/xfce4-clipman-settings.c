@@ -103,6 +103,10 @@ prop_dialog_init (void)
                                 DEFAULT_ADD_PRIMARY_CLIPBOARD);
   gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "persistent-selections")),
                                 DEFAULT_PERSISTENT_PRIMARY_CLIPBOARD);
+  gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "plain-text-only")),
+                                DEFAULT_PLAIN_TEXT_ONLY);
+  if (!WINDOWING_IS_X11 ())
+    gtk_widget_hide (GTK_WIDGET (gtk_builder_get_object (builder, "plain-text-only")));
 #ifdef HAVE_QRENCODE
   gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "show-qr-code")),
                                 DEFAULT_SHOW_QR_CODE);
@@ -137,6 +141,8 @@ prop_dialog_init (void)
                           gtk_builder_get_object (builder, "add-selections"), "active");
   xfconf_g_property_bind (xfconf_channel, "/settings/persistent-primary-clipboard", G_TYPE_BOOLEAN,
                           gtk_builder_get_object (builder, "persistent-selections"), "active");
+  xfconf_g_property_bind (xfconf_channel, "/settings/plain-text-only", G_TYPE_BOOLEAN,
+                          gtk_builder_get_object (builder, "plain-text-only"), "active");
   xfconf_g_property_bind (xfconf_channel, "/tweaks/paste-on-activate",
                           G_TYPE_UINT, G_OBJECT (combobox), "active");
 
