@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the xfce-panel-plugins.xfce4-clipman-plugin package.
 # 
 # Translators:
-# Pjotr <pjotrvertaalt@gmail.com>, 2014,2016-2017,2020,2022-2023
+# Pjotr <pjotrvertaalt@gmail.com>, 2014,2016-2017,2020,2022-2023,2026
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:05+0200\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
-"Last-Translator: Pjotr <pjotrvertaalt@gmail.com>, 2014,2016-2017,2020,2022-2023\n"
+"Last-Translator: Pjotr <pjotrvertaalt@gmail.com>, 2014,2016-2017,2020,2022-2023,2026\n"
 "Language-Team: Dutch (http://app.transifex.com/xfce/xfce-panel-plugins/language/nl/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -72,7 +72,7 @@ msgstr "verbergt acties"
 
 #: panel-plugin/xfce4-clipman-settings.c:544
 msgid "<b>Reset actions</b>"
-msgstr "<b>Acties op beginwaarden instellen</b>"
+msgstr "<b>Acties op standaard terugzetten</b>"
 
 #: panel-plugin/xfce4-clipman-settings.c:546
 msgid ""
@@ -155,11 +155,11 @@ msgstr "Ondersteuning voor _QR-code"
 msgid ""
 "If checked, the menu shows a QR-Code of the currently selected clipboard "
 "entry"
-msgstr "Indien aangevinkt toont het menu een QR-code van het thans geselecteerde element in het klembord"
+msgstr "Indien aangevinkt toont het menu een QR-code van het thans gekozen element in het klembord"
 
 #: panel-plugin/settings-dialog.ui:170
 msgid "Automatically paste a selected item from the history"
-msgstr "Plak automatisch een geselecteerd element vanuit de geschiedenis"
+msgstr "Plak automatisch een gekozen element vanuit de geschiedenis"
 
 #: panel-plugin/settings-dialog.ui:176
 msgid "_Paste instantly:"
@@ -171,13 +171,13 @@ msgstr "<b>Algemeen</b>"
 
 #: panel-plugin/settings-dialog.ui:245
 msgid "P_osition menu at mouse pointer"
-msgstr "Plaats menu bij de muispijl"
+msgstr "Plaats menu bij de muisaanwijzer"
 
 #: panel-plugin/settings-dialog.ui:249
 msgid ""
 "Popup the menu at the mouse pointer position: especially useful for the "
 "xfce4-popup-clipman command"
-msgstr "Laat het menu opduiken op de positie van de muispijl: vooral nuttig bij de opdracht xfce4-popup-clipman"
+msgstr "Laat het menu opduiken op de positie van de muisaanwijzer: vooral nuttig bij de opdracht xfce4-popup-clipman"
 
 #: panel-plugin/settings-dialog.ui:267
 msgid "Maximum items:"
@@ -371,7 +371,7 @@ msgstr "De achtergronddienst voor Klembordbeheer draait niet."
 
 #: panel-plugin/menu.c:171
 msgid "Are you sure you want to clear the history?"
-msgstr "Weet u zeker dat u de geschiedenis wil wissen?"
+msgstr "Weet u zeker dat u de geschiedenis wilt wissen?"
 
 #: panel-plugin/menu.c:176
 msgid "Don't ask again"
@@ -379,7 +379,7 @@ msgstr "Vraag dit niet opnieuw"
 
 #: panel-plugin/menu.c:224
 msgid "Unable to open the Clipman history dialog"
-msgstr "Kon het dialoogscherm met de geschiedenis van Klembordbeheer niet openen"
+msgstr "Kan het dialoogscherm met de geschiedenis van Klembordbeheer niet openen"
 
 #: panel-plugin/menu.c:282 panel-plugin/menu.c:539
 msgid "_Clear history"
