@@ -24,6 +24,7 @@
 #include <gio/gunixinputstream.h>
 #include <glib-unix.h>
 #include <gtk/gtk.h>
+#include <libxfce4ui/libxfce4ui.h>
 #include <libxfce4util/libxfce4util.h>
 
 
@@ -80,6 +81,11 @@ struct _XcpClipboardManagerWayland
   gchar *primary_text;
   gchar *mime_type;
   XcpDataType data_type;
+
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+  /* to also handle persistence, if xfsettingsd isn't already doing so */
+  XfceClipboardManager *xfce_manager;
+#endif
 };
 
 typedef struct _XcpLoadData
@@ -145,6 +151,10 @@ xcp_clipboard_manager_wayland_init (XcpClipboardManagerWayland *manager)
   else
     g_warning ("Your compositor does not seem to support wlr-data-control protocol:"
                " most of Clipman's features won't work");
+
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+  manager->xfce_manager = xfce_clipboard_manager_new (FALSE);
+#endif
 }
 
 
@@ -166,6 +176,10 @@ xcp_clipboard_manager_wayland_finalize (GObject *object)
   if (manager->wl_manager != NULL)
     zwlr_data_control_manager_v1_destroy (manager->wl_manager);
   wl_registry_destroy (manager->wl_registry);
+
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+  g_object_unref (manager->xfce_manager);
+#endif
 
   G_OBJECT_CLASS (xcp_clipboard_manager_wayland_parent_class)->finalize (object);
 }
