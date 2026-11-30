@@ -48,7 +48,7 @@ msgstr "Starpliktuves pārvaldnieks"
 
 #: panel-plugin/xfce4-clipman.desktop.in:6
 msgid "Clipboard Manager Autostart File"
-msgstr "Starpliktuves pārvaldnieka automātiskās palaišanas fails"
+msgstr "Starpliktuves pārvaldnieka automātiskās palaišanas datne"
 
 #: panel-plugin/xfce4-clipman-settings.c:117
 msgid "None"
@@ -336,7 +336,7 @@ msgstr "<b>Komandas</b>"
 
 #: panel-plugin/settings-dialog.ui:1269
 msgid "Type here your custom text, for example a URL, a filename, etc."
-msgstr "Ierakstiet šeit savu pielāgoto tekstu, piemēram, URL, faila nosaukumu utt."
+msgstr "Ierakstiet šeit savu pielāgoto tekstu, piemēram, URL, datnes nosaukumu utt."
 
 #: panel-plugin/settings-dialog.ui:1273
 msgid "Regular expression"
