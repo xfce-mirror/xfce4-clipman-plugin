@@ -158,8 +158,8 @@ prop_dialog_init (void)
                           gtk_builder_get_object (builder, "enable-actions"), "active");
 
   combobox = GTK_WIDGET (gtk_builder_get_object (builder, "combobox-skip-action"));
-  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("shows actions"));
-  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("hides actions"));
+  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("enables actions"));
+  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("disables actions"));
   gtk_combo_box_set_active (GTK_COMBO_BOX (combobox), 0);
   if (!WINDOWING_IS_X11 ())
     gtk_widget_hide (GTK_WIDGET (gtk_builder_get_object (builder, "hbox-skip-action")));
