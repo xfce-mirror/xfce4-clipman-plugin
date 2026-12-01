@@ -94,6 +94,10 @@ __clipman_actions_entry_compare_name (gconstpointer a,
                                       gconstpointer b);
 static void
 __clipman_actions_entry_free (ClipmanActionsEntry *entry);
+static void
+_clipman_actions_execute (const GRegex *regex,
+                          const gchar *text,
+                          const gchar *command);
 
 /*
  * Callbacks declarations
@@ -362,27 +366,15 @@ static void
 cb_entry_activated (GtkMenuItem *mi,
                     gpointer user_data)
 {
-  gchar *real_command;
   const gchar *text;
   const gchar *command;
   const GRegex *regex;
-  GError *error = NULL;
 
   text = g_object_get_data (G_OBJECT (mi), "text");
   command = g_object_get_data (G_OBJECT (mi), "command");
   regex = g_object_get_data (G_OBJECT (mi), "regex");
 
-  real_command = g_regex_replace (regex, text, -1, 0, command, 0, NULL);
-
-  DBG ("Execute command `%s'", real_command);
-
-  g_spawn_command_line_async (real_command, &error);
-  if (error != NULL)
-    {
-      xfce_dialog_show_error (NULL, error, _("Unable to execute the command \"%s\"\n\n%s"), real_command, error->message);
-      g_error_free (error);
-    }
-  g_free (real_command);
+  _clipman_actions_execute (regex, text, command);
 }
 
 static gboolean
@@ -461,6 +453,27 @@ __clipman_actions_entry_free (ClipmanActionsEntry *entry)
   g_regex_unref (entry->regex);
   g_hash_table_destroy (entry->commands);
   g_slice_free (ClipmanActionsEntry, entry);
+}
+
+static void
+_clipman_actions_execute (const GRegex *regex,
+                          const gchar *text,
+                          const gchar *command)
+{
+  gchar *real_command;
+  GError *error = NULL;
+
+  real_command = g_regex_replace (regex, text, -1, 0, command, 0, NULL);
+
+  DBG ("Execute command `%s'", real_command);
+
+  g_spawn_command_line_async (real_command, &error);
+  if (error != NULL)
+    {
+      xfce_dialog_show_error (NULL, error, _("Unable to execute the command \"%s\"\n\n%s"), real_command, error->message);
+      g_error_free (error);
+    }
+  g_free (real_command);
 }
 
 /*
