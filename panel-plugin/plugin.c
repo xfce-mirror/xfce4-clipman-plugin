@@ -142,6 +142,8 @@ plugin_register (void)
                           G_TYPE_BOOLEAN, plugin->collector, "history-ignore-primary-clipboard");
   xfconf_g_property_bind (plugin->channel, "/settings/enable-actions",
                           G_TYPE_BOOLEAN, plugin->collector, "enable-actions");
+  xfconf_g_property_bind (plugin->channel, "/settings/plain-text-only",
+                          G_TYPE_BOOLEAN, plugin->collector, "plain-text-only");
   xfconf_g_property_bind (plugin->channel, "/tweaks/inhibit",
                           G_TYPE_BOOLEAN, plugin->collector, "inhibit");
 
