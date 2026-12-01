@@ -94,6 +94,10 @@ __clipman_actions_entry_compare_name (gconstpointer a,
                                       gconstpointer b);
 static void
 __clipman_actions_entry_free (ClipmanActionsEntry *entry);
+static void
+_clipman_actions_execute (const GRegex *regex,
+                          const gchar *text,
+                          const gchar *command);
 
 /*
  * Callbacks declarations
@@ -146,6 +150,7 @@ typedef enum
   ACTION_NAME,
   REGEX,
   GROUP,
+  AUTOMATIC,
   COMMANDS,
   COMMAND,
   COMMAND_NAME,
@@ -165,6 +170,7 @@ struct _EntryParser
   gchar *action_name;
   gchar *regex;
   gint group;
+  gboolean automatic;
   gchar *command_name;
   gchar *command;
 };
@@ -242,6 +248,8 @@ start_element_handler (GMarkupParseContext *context,
         parser->state = REGEX;
       else if (g_ascii_strcasecmp (element_name, "group") == 0)
         parser->state = GROUP;
+      else if (g_ascii_strcasecmp (element_name, "automatic") == 0)
+        parser->state = AUTOMATIC;
       else if (g_ascii_strcasecmp (element_name, "commands") == 0)
         parser->state = COMMANDS;
       else if (g_ascii_strcasecmp (element_name, "exec") == 0)
@@ -269,6 +277,7 @@ end_element_handler (GMarkupParseContext *context,
       parser->action_name = NULL;
       parser->regex = NULL;
       parser->group = 0;
+      parser->automatic = FALSE;
 
       parser->state = ACTIONS;
       break;
@@ -276,6 +285,7 @@ end_element_handler (GMarkupParseContext *context,
     case ACTION_NAME:
     case REGEX:
     case GROUP:
+    case AUTOMATIC:
     case COMMANDS:
       parser->state = ACTION;
       break;
@@ -290,6 +300,7 @@ end_element_handler (GMarkupParseContext *context,
           clipman_actions_add (parser->actions, parser->action_name, parser->regex,
                                parser->command_name, parser->command);
           clipman_actions_set_group (parser->actions, parser->action_name, parser->group);
+          clipman_actions_set_automatic (parser->actions, parser->action_name, parser->automatic);
         }
 
       g_free (parser->command_name);
@@ -337,6 +348,10 @@ text_handler (GMarkupParseContext *context,
       parser->group = (gint) g_strtod (text, NULL);
       break;
 
+    case AUTOMATIC:
+      parser->automatic = (gboolean) g_strtod (text, NULL);
+      break;
+
     case COMMAND_NAME:
       if (parser->name_use)
         {
@@ -362,27 +377,15 @@ static void
 cb_entry_activated (GtkMenuItem *mi,
                     gpointer user_data)
 {
-  gchar *real_command;
   const gchar *text;
   const gchar *command;
   const GRegex *regex;
-  GError *error = NULL;
 
   text = g_object_get_data (G_OBJECT (mi), "text");
   command = g_object_get_data (G_OBJECT (mi), "command");
   regex = g_object_get_data (G_OBJECT (mi), "regex");
 
-  real_command = g_regex_replace (regex, text, -1, 0, command, 0, NULL);
-
-  DBG ("Execute command `%s'", real_command);
-
-  g_spawn_command_line_async (real_command, &error);
-  if (error != NULL)
-    {
-      xfce_dialog_show_error (NULL, error, _("Unable to execute the command \"%s\"\n\n%s"), real_command, error->message);
-      g_error_free (error);
-    }
-  g_free (real_command);
+  _clipman_actions_execute (regex, text, command);
 }
 
 static gboolean
@@ -461,6 +464,27 @@ __clipman_actions_entry_free (ClipmanActionsEntry *entry)
   g_regex_unref (entry->regex);
   g_hash_table_destroy (entry->commands);
   g_slice_free (ClipmanActionsEntry, entry);
+}
+
+static void
+_clipman_actions_execute (const GRegex *regex,
+                          const gchar *text,
+                          const gchar *command)
+{
+  gchar *real_command;
+  GError *error = NULL;
+
+  real_command = g_regex_replace (regex, text, -1, 0, command, 0, NULL);
+
+  DBG ("Execute command `%s'", real_command);
+
+  g_spawn_command_line_async (real_command, &error);
+  if (error != NULL)
+    {
+      xfce_dialog_show_error (NULL, error, _("Unable to execute the command \"%s\"\n\n%s"), real_command, error->message);
+      g_error_free (error);
+    }
+  g_free (real_command);
 }
 
 /*
@@ -642,6 +666,33 @@ clipman_actions_set_group (ClipmanActions *actions,
 }
 
 /**
+ * clipman_actions_set_automatic:
+ * @actions:            a #ClipmanActions
+ * @action_name:        the human readable name for the regex
+ * @automatic:          whether to execute the commands without popup menu
+ *
+ * Changes the automatic flag of @action_name to @automatic.
+ */
+void
+clipman_actions_set_automatic (ClipmanActions *actions,
+                               const gchar *action_name,
+                               gboolean automatic)
+{
+  ClipmanActionsEntry *entry;
+  GSList *l;
+
+  l = g_slist_find_custom (actions->priv->entries, action_name, __clipman_actions_entry_compare_name);
+  if (l == NULL)
+    {
+      g_warning ("No corresponding entry `%s'", action_name);
+      return;
+    }
+
+  entry = l->data;
+  entry->automatic = automatic;
+}
+
+/**
  * clipman_actions_get_entries:
  * @actions:    a #ClipmanActions
  *
@@ -697,6 +748,7 @@ clipman_actions_match (ClipmanActions *actions,
  * @text:       the text to match against the existing regex's
  *
  * Builds and displays a menu with matching actions for @text.
+ * Matching actions with the automatic flag are executed directly instead.
  *
  * Read clipman_actions_match() for more information.
  */
@@ -707,7 +759,7 @@ clipman_actions_match_with_menu (ClipmanActions *actions,
 {
   ClipmanActionsEntry *entry;
   GtkWidget *mi;
-  GSList *l, *entries;
+  GSList *l, *next, *entries;
   GdkModifierType state = 0;
   GdkDisplay *display = gdk_display_get_default ();
   GdkSeat *seat = gdk_display_get_default_seat (display);
@@ -733,6 +785,26 @@ clipman_actions_match_with_menu (ClipmanActions *actions,
     }
 
   entries = clipman_actions_match (actions, group, text);
+
+  /* Execute the actions without popup menu */
+  for (l = entries; l != NULL; l = next)
+    {
+      next = l->next;
+      entry = l->data;
+
+      if (!entry->automatic)
+        continue;
+
+      {
+        GHashTableIter iter;
+        gpointer key, value;
+        g_hash_table_iter_init (&iter, entry->commands);
+        while (g_hash_table_iter_next (&iter, &key, &value))
+          _clipman_actions_execute (entry->regex, text, value);
+      }
+
+      entries = g_slist_delete_link (entries, l);
+    }
 
   if (entries == NULL)
     return;
@@ -876,6 +948,8 @@ clipman_actions_save (ClipmanActions *actions)
       g_free (tmp);
 
       g_string_append_printf (output, "\t\t<group>%d</group>\n", entry->group);
+      if (entry->automatic)
+        g_string_append (output, "\t\t<automatic>1</automatic>\n");
 
       g_string_append (output, "\t\t<commands>\n");
 
