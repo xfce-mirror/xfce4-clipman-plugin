@@ -32,6 +32,7 @@ struct _ClipmanActionsEntry
   gchar *pattern;
   GRegex *regex;
   gint group;
+  gboolean automatic;
   GHashTable *commands;
 };
 
@@ -61,6 +62,10 @@ void
 clipman_actions_set_group (ClipmanActions *actions,
                            const gchar *action_name,
                            gint group);
+void
+clipman_actions_set_automatic (ClipmanActions *actions,
+                               const gchar *action_name,
+                               gboolean automatic);
 const GSList *
 clipman_actions_get_entries (ClipmanActions *actions);
 GSList *
