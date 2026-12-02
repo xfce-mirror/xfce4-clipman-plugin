@@ -339,7 +339,7 @@
                       <object class="GtkLabel" id="label1">
                         <property name="visible">True</property>
                         <property name="can_focus">False</property>
-                        <property name="label" translatable="yes">&lt;b&gt;_Enable automatic actions&lt;/b&gt;</property>
+                        <property name="label" translatable="yes">&lt;b&gt;_Enable custom actions&lt;/b&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="use_underline">True</property>
                         <property name="xalign">0</property>
@@ -380,7 +380,7 @@ Otherwise the menu will only appear when calling "xfce4-popup-clipman-actions" (
                       <object class="GtkBox" id="hbox-skip-action">
                         <property name="visible">True</property>
                         <property name="can_focus">False</property>
-                        <property name="tooltip_text" translatable="yes">When the selection is done and the Control key is still pressed down, the popup menu for matched actions will be shown or hidden</property>
+                        <property name="tooltip_text" translatable="yes">When the selection is done and the Control key is still pressed down, matched actions will be enabled or disabled</property>
                         <property name="spacing">4</property>
                         <child>
                           <object class="GtkLabel" id="label-skip-action">
@@ -1006,6 +1006,22 @@ Otherwise the menu will only appear when calling "xfce4-popup-clipman-actions" (
                           </packing>
                         </child>
                         <child>
+                          <object class="GtkCheckButton" id="automatic">
+                            <property name="label" translatable="yes">Execute automatically</property>
+                            <property name="visible">True</property>
+                            <property name="can_focus">True</property>
+                            <property name="receives_default">False</property>
+                            <property name="has_tooltip">True</property>
+                            <property name="tooltip_text" translatable="yes">Check this option to execute all commands of the action automatically, without showing the popup menu. Use with care: commands will run on any matching text you select or copy.</property>
+                            <property name="draw_indicator">True</property>
+                          </object>
+                          <packing>
+                            <property name="expand">False</property>
+                            <property name="fill">True</property>
+                            <property name="position">2</property>
+                          </packing>
+                        </child>
+                        <child>
                           <object class="GtkCheckButton" id="manual">
                             <property name="label" translatable="yes">Activate on manual copy instead of selection</property>
                             <property name="visible">True</property>
@@ -1018,7 +1034,7 @@ Otherwise the menu will only appear when calling "xfce4-popup-clipman-actions" (
                           <packing>
                             <property name="expand">False</property>
                             <property name="fill">True</property>
-                            <property name="position">2</property>
+                            <property name="position">3</property>
                           </packing>
                         </child>
                       </object>
