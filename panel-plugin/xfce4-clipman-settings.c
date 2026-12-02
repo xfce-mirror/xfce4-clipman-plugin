@@ -158,8 +158,8 @@ prop_dialog_init (void)
                           gtk_builder_get_object (builder, "enable-actions"), "active");
 
   combobox = GTK_WIDGET (gtk_builder_get_object (builder, "combobox-skip-action"));
-  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("shows actions"));
-  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("hides actions"));
+  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("enables actions"));
+  gtk_combo_box_text_append_text (GTK_COMBO_BOX_TEXT (combobox), _("disables actions"));
   gtk_combo_box_set_active (GTK_COMBO_BOX (combobox), 0);
   if (!WINDOWING_IS_X11 ())
     gtk_widget_hide (GTK_WIDGET (gtk_builder_get_object (builder, "hbox-skip-action")));
@@ -383,12 +383,14 @@ apply_action (const gchar *original_action_name)
   const gchar *action_name;
   const gchar *regex;
   gint group;
+  gboolean automatic;
   gchar *command_name;
   gchar *command;
 
   action_name = gtk_entry_get_text (GTK_ENTRY (gtk_builder_get_object (builder, "action-name")));
   regex = gtk_entry_get_text (GTK_ENTRY (gtk_builder_get_object (builder, "regex")));
   group = (gint) gtk_toggle_button_get_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "manual")));
+  automatic = gtk_toggle_button_get_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "automatic")));
 
   treeview = GTK_WIDGET (gtk_builder_get_object (builder, "commands"));
   model = gtk_tree_view_get_model (GTK_TREE_VIEW (treeview));
@@ -405,6 +407,7 @@ apply_action (const gchar *original_action_name)
       gtk_tree_model_get (model, &iter, 1, &command_name, 2, &command, -1);
       clipman_actions_add (actions, action_name, regex, command_name, command);
       clipman_actions_set_group (actions, action_name, group);
+      clipman_actions_set_automatic (actions, action_name, automatic);
       g_free (command_name);
       g_free (command);
     }
@@ -507,6 +510,7 @@ cb_actions_row_activated (GtkTreeView *treeview,
   gtk_entry_set_text (GTK_ENTRY (gtk_builder_get_object (builder, "action-name")), entry->action_name);
   gtk_entry_set_text (GTK_ENTRY (gtk_builder_get_object (builder, "regex")), entry->pattern);
   gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "manual")), entry->group);
+  gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "automatic")), entry->automatic);
 
   res = gtk_dialog_run (GTK_DIALOG (action_dialog));
   gtk_widget_hide (action_dialog);
@@ -603,6 +607,7 @@ entry_dialog_cleanup (void)
   gtk_entry_set_text (GTK_ENTRY (gtk_builder_get_object (builder, "action-name")), "");
   gtk_entry_set_text (GTK_ENTRY (gtk_builder_get_object (builder, "regex")), "");
   gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "manual")), FALSE);
+  gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (gtk_builder_get_object (builder, "automatic")), FALSE);
 
   model = gtk_tree_view_get_model (GTK_TREE_VIEW (gtk_builder_get_object (builder, "commands")));
   gtk_list_store_clear (GTK_LIST_STORE (model));
