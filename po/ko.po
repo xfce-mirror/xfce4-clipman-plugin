@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:05+0200\n"
+"POT-Creation-Date: 2026-12-03 00:58+0100\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>, 2012-2014,2016,2020,2022-2023\n"
 "Language-Team: Korean (http://app.transifex.com/xfce/xfce-panel-plugins/language/ko/)\n"
@@ -21,8 +21,8 @@ msgstr ""
 #: data/appdata/xfce4-clipman.appdata.xml.in:6
 #: panel-plugin/xfce4-clipman-plugin.desktop.in:5
 #: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:4
-#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:120
-#: panel-plugin/plugin.c:107 panel-plugin/plugin.c:460
+#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:125
+#: panel-plugin/plugin.c:108 panel-plugin/plugin.c:465
 msgid "Clipman"
 msgstr "Clipman"
 
@@ -48,63 +48,63 @@ msgstr "클립보드 관리자"
 msgid "Clipboard Manager Autostart File"
 msgstr "클립보드 관리자 자동 시작 파일"
 
-#: panel-plugin/xfce4-clipman-settings.c:117
+#: panel-plugin/xfce4-clipman-settings.c:123
 msgid "None"
 msgstr "없음"
 
 #. TRANSLATORS: Keyboard shortcut
-#: panel-plugin/xfce4-clipman-settings.c:119
+#: panel-plugin/xfce4-clipman-settings.c:125
 msgid "Ctrl+V"
 msgstr "Ctrl+V"
 
 #. TRANSLATORS: Keyboard shortcut
-#: panel-plugin/xfce4-clipman-settings.c:121
+#: panel-plugin/xfce4-clipman-settings.c:127
 msgid "Shift+Insert"
 msgstr "Shift+Insert"
 
-#: panel-plugin/xfce4-clipman-settings.c:155
-msgid "shows actions"
-msgstr "동작 표시"
+#: panel-plugin/xfce4-clipman-settings.c:161
+msgid "enables actions"
+msgstr ""
 
-#: panel-plugin/xfce4-clipman-settings.c:156
-msgid "hides actions"
-msgstr "동작 숨김"
+#: panel-plugin/xfce4-clipman-settings.c:162
+msgid "disables actions"
+msgstr ""
 
-#: panel-plugin/xfce4-clipman-settings.c:544
+#: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
 msgstr "<b>재설정 동작</b>"
 
-#: panel-plugin/xfce4-clipman-settings.c:546
+#: panel-plugin/xfce4-clipman-settings.c:560
 msgid ""
 "Are you sure you want to reset the actions to the system default values?"
 msgstr "정말로 시스템 기본값으로 동작을 재설정 하시렵니까?"
 
-#: panel-plugin/xfce4-clipman-history.c:259
+#: panel-plugin/xfce4-clipman-history.c:260
 msgid "Enter search phrase here"
 msgstr "검색 어구를 여기에 입력하십시오"
 
 #. Insert empty menu item
-#: panel-plugin/xfce4-clipman-history.c:319 panel-plugin/menu.c:361
+#: panel-plugin/xfce4-clipman-history.c:320 panel-plugin/menu.c:368
 msgid "History is empty"
 msgstr "기록이 없습니다"
 
-#: panel-plugin/xfce4-clipman-history.c:385
+#: panel-plugin/xfce4-clipman-history.c:386
 msgid "_Paste"
 msgstr "붙여넣기(_P)"
 
-#: panel-plugin/xfce4-clipman-history.c:390
+#: panel-plugin/xfce4-clipman-history.c:391
 msgid "_Copy"
 msgstr "복사(_C)"
 
-#: panel-plugin/xfce4-clipman-history.c:424
+#: panel-plugin/xfce4-clipman-history.c:425
 msgid "Clipman History"
 msgstr "클립보드 관리자 기록"
 
-#: panel-plugin/xfce4-clipman-history.c:432 panel-plugin/settings-dialog.ui:49
+#: panel-plugin/xfce4-clipman-history.c:433 panel-plugin/settings-dialog.ui:49
 msgid "_Help"
 msgstr "도움말(_H)"
 
-#: panel-plugin/xfce4-clipman-history.c:436
+#: panel-plugin/xfce4-clipman-history.c:437
 msgid "_Settings"
 msgstr "설정(_S)"
 
@@ -140,211 +140,222 @@ msgstr "이 항목을 표시하면, 기본 클립보드에 선택 항목을 동�
 msgid "_Persist mouse selections"
 msgstr "마우스 선택 유지(_P)"
 
-#: panel-plugin/settings-dialog.ui:139
+#: panel-plugin/settings-dialog.ui:138
 msgid ""
 "If checked, the primary clipboard (middle-click paste) will persist until "
 "next selection if current selection is lost (e.g. by left-clicking anywhere "
 "in a text area)"
 msgstr "이 항목을 표시하면, 현재 선택 항목을 취소했을 경우 다음 항목을 선택하기 전(예: 텍스트 영역 어디든 왼쪽 단추를 누를 경우)까지 기본 클립보드(가운데 단추 붙여넣기)의 내용을 그대로 가집니다"
 
-#: panel-plugin/settings-dialog.ui:151
+#: panel-plugin/settings-dialog.ui:150
 msgid "_QR-Code support"
 msgstr "QR코드 지원(_Q)"
 
-#: panel-plugin/settings-dialog.ui:156
+#: panel-plugin/settings-dialog.ui:155
 msgid ""
 "If checked, the menu shows a QR-Code of the currently selected clipboard "
 "entry"
 msgstr "항목을 표시하면, 현재 선택한 클립보드 항목의 QR-코드를 메뉴에 표시합니다"
 
-#: panel-plugin/settings-dialog.ui:170
+#: panel-plugin/settings-dialog.ui:169
 msgid "Automatically paste a selected item from the history"
 msgstr "기록에서 선택한 항목을 자동으로 붙여넣기"
 
-#: panel-plugin/settings-dialog.ui:176
+#: panel-plugin/settings-dialog.ui:175
 msgid "_Paste instantly:"
 msgstr "임시로 붙여넣기(_P):"
 
-#: panel-plugin/settings-dialog.ui:214
+#: panel-plugin/settings-dialog.ui:213
 msgid "<b>General</b>"
 msgstr "<b>일반</b>"
 
-#: panel-plugin/settings-dialog.ui:245
+#: panel-plugin/settings-dialog.ui:244
 msgid "P_osition menu at mouse pointer"
 msgstr "마우스 포인터에 메뉴 위치(_O)"
 
-#: panel-plugin/settings-dialog.ui:249
+#: panel-plugin/settings-dialog.ui:248
 msgid ""
 "Popup the menu at the mouse pointer position: especially useful for the "
 "xfce4-popup-clipman command"
 msgstr "마우스 포인터 위치에 메뉴 표시: xfce4-popup-clipman 명령 실행시 요긴합니다"
 
-#: panel-plugin/settings-dialog.ui:267
+#: panel-plugin/settings-dialog.ui:266
 msgid "Maximum items:"
 msgstr "최대 항목 수:"
 
-#: panel-plugin/settings-dialog.ui:304
+#: panel-plugin/settings-dialog.ui:303
 msgid "<b>Menu</b>"
 msgstr "<b>메뉴</b>"
 
-#: panel-plugin/settings-dialog.ui:321
+#: panel-plugin/settings-dialog.ui:320
 msgid "_Behavior"
 msgstr "동작(_B)"
 
-#: panel-plugin/settings-dialog.ui:343
-msgid "<b>_Enable automatic actions</b>"
-msgstr "자동 동작 활성화(_E)"
+#: panel-plugin/settings-dialog.ui:342
+msgid "<b>_Enable custom actions</b>"
+msgstr ""
 
-#: panel-plugin/settings-dialog.ui:358
+#: panel-plugin/settings-dialog.ui:357
 msgid ""
 "If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
 "Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
 msgstr "이 부분을 표시하면, 정규 표현식과 클립보드의 텍스트를 비교하고, 가능한 동작을 메뉴에 자동으로 표시합니다.\n아니면 \"xfce4-popup-clipman-actions\"를 실행할 때 (그리고 일치하는 부분을 찾았을 때) 메뉴를 나타냅니다"
 
-#: panel-plugin/settings-dialog.ui:384
+#: panel-plugin/settings-dialog.ui:383
 msgid ""
-"When the selection is done and the Control key is still pressed down, the "
-"popup menu for matched actions will be shown or hidden"
-msgstr "선택이 끝난 상황에서도 Ctrl 키를 누르고 있으면 적절한 동작에 대한 단축 메뉴를 나타내거나 숨깁니다"
+"When the selection is done and the Control key is still pressed down, "
+"matched actions will be enabled or disabled"
+msgstr ""
 
-#: panel-plugin/settings-dialog.ui:390
+#: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
 msgstr "선택하는 동안 Ctrl 누름(_P)"
 
-#: panel-plugin/settings-dialog.ui:459
+#: panel-plugin/settings-dialog.ui:458
 msgid "Add action"
 msgstr "동작 추가"
 
-#: panel-plugin/settings-dialog.ui:481
+#: panel-plugin/settings-dialog.ui:480
 msgid "Edit action"
 msgstr "동작 편집"
 
-#: panel-plugin/settings-dialog.ui:503
+#: panel-plugin/settings-dialog.ui:502
 msgid "Delete action"
 msgstr "동작 삭제"
 
-#: panel-plugin/settings-dialog.ui:524
+#: panel-plugin/settings-dialog.ui:523
 msgid "Reset all actions to the system default values"
 msgstr "모든 동작을 시스템 기본값으로 초기화"
 
-#: panel-plugin/settings-dialog.ui:571
+#: panel-plugin/settings-dialog.ui:570
 msgid "_Actions"
 msgstr "동작(_A)"
 
-#: panel-plugin/settings-dialog.ui:594
+#: panel-plugin/settings-dialog.ui:593
 msgid "<b>Remember history</b>"
 msgstr "<b>기록 기억</b>"
 
-#: panel-plugin/settings-dialog.ui:631
+#: panel-plugin/settings-dialog.ui:630
 msgid "Remember last copied _image"
 msgstr "마지막에 복사한 그림 기억(_I)"
 
-#: panel-plugin/settings-dialog.ui:635
+#: panel-plugin/settings-dialog.ui:634
 msgid ""
 "If checked, this option allows one to store one image inside the history"
 msgstr "이 부분을 표시하면, 기록에 이미지 하나를 저장할 수 있게 합니다"
 
-#: panel-plugin/settings-dialog.ui:647
+#: panel-plugin/settings-dialog.ui:646
 msgid "_Reorder history items"
 msgstr "기록 항목 재정렬(_R)"
 
-#: panel-plugin/settings-dialog.ui:651
+#: panel-plugin/settings-dialog.ui:650
 msgid ""
 "Push last copied text to the top of the history, useful to reorder old items"
 msgstr "최근 복사한 문자열을 기록 상단에 올려둡니다. 오래된 항목을 재정렬하는데 유용합니다"
 
-#: panel-plugin/settings-dialog.ui:663
+#: panel-plugin/settings-dialog.ui:662
 msgid "Re_verse history order"
 msgstr "기록 순서 뒤집기(_V)"
 
-#: panel-plugin/settings-dialog.ui:667
+#: panel-plugin/settings-dialog.ui:666
 msgid "Reverse order of the history shown in the menu"
 msgstr "메뉴에 기록상의 역순으로 보입니다"
 
-#: panel-plugin/settings-dialog.ui:679
+#: panel-plugin/settings-dialog.ui:678
 msgid "Ignore mouse s_elections"
 msgstr "마우스 선택 무시(_E)"
 
-#: panel-plugin/settings-dialog.ui:684
+#: panel-plugin/settings-dialog.ui:683
 msgid ""
 "If checked, the selections won't affect the history except the manual copies"
 msgstr "이 부분을 표시하면 수동 복사를 제외한 모든 기록에 선택에 대한 영향을 주지 않습니다. "
 
-#: panel-plugin/settings-dialog.ui:703
+#: panel-plugin/settings-dialog.ui:702
 msgid "Size of the _history:"
 msgstr "기록 갯수(_H):"
 
-#: panel-plugin/settings-dialog.ui:719
+#: panel-plugin/settings-dialog.ui:718
 msgid "5"
 msgstr "5"
 
-#: panel-plugin/settings-dialog.ui:753
+#: panel-plugin/settings-dialog.ui:752
 msgid "H_istory"
 msgstr "기록(_I)"
 
-#: panel-plugin/settings-dialog.ui:777
+#: panel-plugin/settings-dialog.ui:776
 msgid "Edit Action"
 msgstr "동작 편집"
 
-#: panel-plugin/settings-dialog.ui:803 panel-plugin/settings-dialog.ui:1298
+#: panel-plugin/settings-dialog.ui:802 panel-plugin/settings-dialog.ui:1313
 msgid "_Cancel"
 msgstr "취소(_C)"
 
-#: panel-plugin/settings-dialog.ui:817 panel-plugin/settings-dialog.ui:1312
+#: panel-plugin/settings-dialog.ui:816 panel-plugin/settings-dialog.ui:1327
 msgid "_OK"
 msgstr "확인(_O)"
 
-#: panel-plugin/settings-dialog.ui:886 panel-plugin/settings-dialog.ui:1114
+#: panel-plugin/settings-dialog.ui:885 panel-plugin/settings-dialog.ui:1129
 msgid "Name:"
 msgstr "이름:"
 
-#: panel-plugin/settings-dialog.ui:898
+#: panel-plugin/settings-dialog.ui:897
 msgid "Pattern:"
 msgstr "패턴:"
 
-#: panel-plugin/settings-dialog.ui:985
+#: panel-plugin/settings-dialog.ui:984
 msgid ""
 "You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
 "commands. The parameter \"\\0\" represents the complete text. The pattern is"
 " always anchored within the special characters ^$"
 msgstr "명령에 대체 인자 \"\\1\", \"\\2\" 등을 사용할 수 있습니다. 인자 \"\\0\"은 전체 문장을 나타냅니다. 패턴은 늘 ^$ 특수문자 안에 붙입니다."
 
-#: panel-plugin/settings-dialog.ui:1011
+#: panel-plugin/settings-dialog.ui:1010
+msgid "Execute automatically"
+msgstr ""
+
+#: panel-plugin/settings-dialog.ui:1015
+msgid ""
+"Check this option to execute all commands of the action automatically, "
+"without showing the popup menu. Use with care: commands will run on any "
+"matching text you select or copy."
+msgstr ""
+
+#: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
 msgstr "선택 대신 직접 복사 활성"
 
-#: panel-plugin/settings-dialog.ui:1016
+#: panel-plugin/settings-dialog.ui:1031
 msgid ""
 "By default the action is triggered by a selection: check this option to "
 "trigger the action when you make a manual copy instead. Note that in this "
 "case, the Control key no longer has any effect."
 msgstr "기본적으로 선택 행위로 동작을 수행합니다: 대신 직접 복사 방식을 수행하려면 이 옵션을 선택하십시오. 이 경우 Ctrl 키는 더이상 제 역할을 수행하지 않음을 참고하십시오."
 
-#: panel-plugin/settings-dialog.ui:1033
+#: panel-plugin/settings-dialog.ui:1048
 msgid "<b>Action</b>"
 msgstr "<b>동작</b>"
 
-#: panel-plugin/settings-dialog.ui:1102
+#: panel-plugin/settings-dialog.ui:1117
 msgid "Command:"
 msgstr "명령:"
 
-#: panel-plugin/settings-dialog.ui:1243
+#: panel-plugin/settings-dialog.ui:1258
 msgid "<b>Commands</b>"
 msgstr "<b>명령</b>"
 
-#: panel-plugin/settings-dialog.ui:1269
+#: panel-plugin/settings-dialog.ui:1284
 msgid "Type here your custom text, for example a URL, a filename, etc."
 msgstr "URL, 파일 이름 등을 입력하십시오"
 
-#: panel-plugin/settings-dialog.ui:1273
+#: panel-plugin/settings-dialog.ui:1288
 msgid "Regular expression"
 msgstr "정규 표현식"
 
-#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:151
+#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:158
 msgid "_Disable"
 msgstr "비활성화(_D)"
 
-#: panel-plugin/actions.c:373
+#: panel-plugin/actions.c:484
 #, c-format
 msgid ""
 "Unable to execute the command \"%s\"\n"
@@ -369,50 +380,50 @@ msgstr "'xfce4-clipman'으로 실행할 수 있습니다."
 msgid "The Clipboard Manager Daemon is not running."
 msgstr "클립보드 관리자가 실행 중이 아닙니다."
 
-#: panel-plugin/menu.c:171
+#: panel-plugin/menu.c:179
 msgid "Are you sure you want to clear the history?"
 msgstr "정말로 기록을 비우시렵니까?"
 
-#: panel-plugin/menu.c:176
+#: panel-plugin/menu.c:184
 msgid "Don't ask again"
 msgstr "다시 묻지 않음"
 
-#: panel-plugin/menu.c:224
+#: panel-plugin/menu.c:232
 msgid "Unable to open the Clipman history dialog"
 msgstr "클립보드 관리자 기록 대화상자를 열 수 없습니다"
 
-#: panel-plugin/menu.c:282 panel-plugin/menu.c:539
+#: panel-plugin/menu.c:289 panel-plugin/menu.c:546
 msgid "_Clear history"
 msgstr "기록 지우기(_C)"
 
-#: panel-plugin/menu.c:383
+#: panel-plugin/menu.c:390
 msgid "_Clear clipboard"
 msgstr "클립보드 지우기(_C)"
 
-#: panel-plugin/menu.c:429
+#: panel-plugin/menu.c:436
 msgid "Could not generate QR-Code."
 msgstr "QR-코드를 만들 수 없습니다."
 
-#: panel-plugin/menu.c:530
+#: panel-plugin/menu.c:537
 msgid "_Show full history..."
 msgstr "전체 기록 표시(_S)..."
 
-#: panel-plugin/menu.c:547
+#: panel-plugin/menu.c:554
 msgid "_Clipman settings..."
 msgstr "클립보드 관리자 설정(_C)..."
 
-#: panel-plugin/plugin.c:444
+#: panel-plugin/plugin.c:445
 msgid "Contributors:"
 msgstr "공헌자:"
 
-#: panel-plugin/plugin.c:462
+#: panel-plugin/plugin.c:467
 msgid "Clipboard Manager for Xfce"
 msgstr "Xfce 클립보드 관리자"
 
-#: panel-plugin/plugin.c:470
+#: panel-plugin/plugin.c:474
 msgid "translator-credits"
 msgstr "Seong-ho Cho <darkcircle.0426@gmail.com>\nJunggyu Bag <bagjunggyu@gmail.com>"
 
-#: panel-plugin/plugin.c:484
+#: panel-plugin/plugin.c:488
 msgid "Unable to open the settings dialog"
 msgstr "설정 대화 상자를 열 수 없습니다"
