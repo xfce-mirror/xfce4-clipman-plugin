@@ -5,7 +5,7 @@
 # Translators:
 # Kiril Kirilov <cybercop_montana@abv.bg>, 2013
 # Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>, 2014
-# Kiril Kirilov <cybercop_montana@abv.bg>, 2013-2014,2016,2020,2022-2023
+# Kiril Kirilov <cybercop_montana@abv.bg>, 2013-2014,2016,2020,2022-2023,2026
 # Любомир Василев, 2015
 msgid ""
 msgstr ""
@@ -13,7 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-03 00:58+0100\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
-"Last-Translator: Kiril Kirilov <cybercop_montana@abv.bg>, 2013-2014,2016,2020,2022-2023\n"
+"Last-Translator: Kiril Kirilov <cybercop_montana@abv.bg>, 2013-2014,2016,2020,2022-2023,2026\n"
 "Language-Team: Bulgarian (http://app.transifex.com/xfce/xfce-panel-plugins/language/bg/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -67,11 +67,11 @@ msgstr "Shift+Insert"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "разрешени действие"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "забранени действия"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -196,7 +196,7 @@ msgstr "_Поведение"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "<b>_Разрешаване на потребителски действия</b>"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
@@ -208,7 +208,7 @@ msgstr "Ако е избрано, текстовете от системния �
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "Когато селекцията е направена и клавишът Control все още е задържан натиснат, съответстващите действия ще бъдат активирани или деактивирани"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
@@ -314,14 +314,14 @@ msgstr "Вие можете да използвате параметрите н�
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "Автоматично изпълнение"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "Изберете тази опция, за да се изпълняват автоматично всички команди от действието, без да се показва изскачащо меню. Използвайте внимателно: командите ще се изпълнят върху всеки съвпадащ текст, който изберете или копирате."
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
