@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the xfce-panel-plugins.xfce4-clipman-plugin package.
 # 
 # Translators:
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024,2026
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:05+0200\n"
+"POT-Creation-Date: 2026-12-03 00:58+0100\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
-"Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024\n"
+"Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024,2026\n"
 "Language-Team: Romanian (http://app.transifex.com/xfce/xfce-panel-plugins/language/ro/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,8 +21,8 @@ msgstr ""
 #: data/appdata/xfce4-clipman.appdata.xml.in:6
 #: panel-plugin/xfce4-clipman-plugin.desktop.in:5
 #: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:4
-#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:120
-#: panel-plugin/plugin.c:107 panel-plugin/plugin.c:460
+#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:125
+#: panel-plugin/plugin.c:108 panel-plugin/plugin.c:465
 msgid "Clipman"
 msgstr "Clipman"
 
@@ -48,63 +48,63 @@ msgstr "Gestionar clipboard"
 msgid "Clipboard Manager Autostart File"
 msgstr "Fișier auto-start pentru gestionarul de clipboard"
 
-#: panel-plugin/xfce4-clipman-settings.c:117
+#: panel-plugin/xfce4-clipman-settings.c:123
 msgid "None"
 msgstr "Nimic"
 
 #. TRANSLATORS: Keyboard shortcut
-#: panel-plugin/xfce4-clipman-settings.c:119
+#: panel-plugin/xfce4-clipman-settings.c:125
 msgid "Ctrl+V"
 msgstr "Ctrl+V"
 
 #. TRANSLATORS: Keyboard shortcut
-#: panel-plugin/xfce4-clipman-settings.c:121
+#: panel-plugin/xfce4-clipman-settings.c:127
 msgid "Shift+Insert"
 msgstr "Shift+Insert"
 
-#: panel-plugin/xfce4-clipman-settings.c:155
-msgid "shows actions"
-msgstr "afișează acțiunile"
+#: panel-plugin/xfce4-clipman-settings.c:161
+msgid "enables actions"
+msgstr "activează acțiunile"
 
-#: panel-plugin/xfce4-clipman-settings.c:156
-msgid "hides actions"
-msgstr "ascunde acțiunile"
+#: panel-plugin/xfce4-clipman-settings.c:162
+msgid "disables actions"
+msgstr "dezactivează acțiunile"
 
-#: panel-plugin/xfce4-clipman-settings.c:544
+#: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
 msgstr "<b>Reinițializare acțiuni</b>"
 
-#: panel-plugin/xfce4-clipman-settings.c:546
+#: panel-plugin/xfce4-clipman-settings.c:560
 msgid ""
 "Are you sure you want to reset the actions to the system default values?"
 msgstr "Sunteți sigur că doriți să readuceți acțiunile la valorile implicite ale sistemului?"
 
-#: panel-plugin/xfce4-clipman-history.c:259
+#: panel-plugin/xfce4-clipman-history.c:260
 msgid "Enter search phrase here"
 msgstr "Introduceți termenii de căutare"
 
 #. Insert empty menu item
-#: panel-plugin/xfce4-clipman-history.c:319 panel-plugin/menu.c:361
+#: panel-plugin/xfce4-clipman-history.c:320 panel-plugin/menu.c:368
 msgid "History is empty"
 msgstr "Jurnalul istoricului este gol"
 
-#: panel-plugin/xfce4-clipman-history.c:385
+#: panel-plugin/xfce4-clipman-history.c:386
 msgid "_Paste"
 msgstr "Li_pește"
 
-#: panel-plugin/xfce4-clipman-history.c:390
+#: panel-plugin/xfce4-clipman-history.c:391
 msgid "_Copy"
 msgstr "_Copiază"
 
-#: panel-plugin/xfce4-clipman-history.c:424
+#: panel-plugin/xfce4-clipman-history.c:425
 msgid "Clipman History"
 msgstr "Istoric Clipman"
 
-#: panel-plugin/xfce4-clipman-history.c:432 panel-plugin/settings-dialog.ui:49
+#: panel-plugin/xfce4-clipman-history.c:433 panel-plugin/settings-dialog.ui:49
 msgid "_Help"
 msgstr "_Ajutor"
 
-#: panel-plugin/xfce4-clipman-history.c:436
+#: panel-plugin/xfce4-clipman-history.c:437
 msgid "_Settings"
 msgstr "_Configurări"
 
@@ -140,211 +140,222 @@ msgstr "Dacă este bifată, selecțiile vor fi sincronizate cu clipboard-ul impl
 msgid "_Persist mouse selections"
 msgstr "Selecții _persistente ale mouse-ului"
 
-#: panel-plugin/settings-dialog.ui:139
+#: panel-plugin/settings-dialog.ui:138
 msgid ""
 "If checked, the primary clipboard (middle-click paste) will persist until "
 "next selection if current selection is lost (e.g. by left-clicking anywhere "
 "in a text area)"
 msgstr "Dacă este bifată, clipboard-ul primar (lipire prin clic pe butonul din mijloc al mouse-ului) va persista până la următoarea selecție dacă selecția curentă este pierdută (de exemplu, prin clic cu butonul din stânga al mouse-ului oriunde într-o zonă de text)"
 
-#: panel-plugin/settings-dialog.ui:151
+#: panel-plugin/settings-dialog.ui:150
 msgid "_QR-Code support"
 msgstr "Suport pentru coduri _QR"
 
-#: panel-plugin/settings-dialog.ui:156
+#: panel-plugin/settings-dialog.ui:155
 msgid ""
 "If checked, the menu shows a QR-Code of the currently selected clipboard "
 "entry"
 msgstr "Dacă este bifată, meniul afișează un cod QR al intrării din clipboard selectate în prezent"
 
-#: panel-plugin/settings-dialog.ui:170
+#: panel-plugin/settings-dialog.ui:169
 msgid "Automatically paste a selected item from the history"
 msgstr "Lipește automat un element selectat din istoric"
 
-#: panel-plugin/settings-dialog.ui:176
+#: panel-plugin/settings-dialog.ui:175
 msgid "_Paste instantly:"
 msgstr "Li_pire instantanee:"
 
-#: panel-plugin/settings-dialog.ui:214
+#: panel-plugin/settings-dialog.ui:213
 msgid "<b>General</b>"
 msgstr "<b>General</b>"
 
-#: panel-plugin/settings-dialog.ui:245
+#: panel-plugin/settings-dialog.ui:244
 msgid "P_osition menu at mouse pointer"
 msgstr "P_poziționarea meniului la indicatorul mouse-ului"
 
-#: panel-plugin/settings-dialog.ui:249
+#: panel-plugin/settings-dialog.ui:248
 msgid ""
 "Popup the menu at the mouse pointer position: especially useful for the "
 "xfce4-popup-clipman command"
 msgstr "Afișează meniul la poziția indicatorului mouse-ului: util mai ales pentru comanda «xfce4-popup-clipman»"
 
-#: panel-plugin/settings-dialog.ui:267
+#: panel-plugin/settings-dialog.ui:266
 msgid "Maximum items:"
 msgstr "Numărul maxim de elemente:"
 
-#: panel-plugin/settings-dialog.ui:304
+#: panel-plugin/settings-dialog.ui:303
 msgid "<b>Menu</b>"
 msgstr "<b>Meniu</b>"
 
-#: panel-plugin/settings-dialog.ui:321
+#: panel-plugin/settings-dialog.ui:320
 msgid "_Behavior"
 msgstr "Comportame_nt"
 
-#: panel-plugin/settings-dialog.ui:343
-msgid "<b>_Enable automatic actions</b>"
-msgstr "<b>Activ_ează acțiunili automate</b>"
+#: panel-plugin/settings-dialog.ui:342
+msgid "<b>_Enable custom actions</b>"
+msgstr "<b>Activ_ează acțiunile personalizate</b>"
 
-#: panel-plugin/settings-dialog.ui:358
+#: panel-plugin/settings-dialog.ui:357
 msgid ""
 "If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
 "Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
 msgstr "Dacă este bifată, textele din clipboard vor fi comparate cu expresiile regulate și un meniu va afișa automat acțiunile posibile.\nÎn caz contrar, meniul va apărea numai atunci când se apelează «xfce4-popup-clipman-actions» (și a fost găsită o potrivire)"
 
-#: panel-plugin/settings-dialog.ui:384
+#: panel-plugin/settings-dialog.ui:383
 msgid ""
-"When the selection is done and the Control key is still pressed down, the "
-"popup menu for matched actions will be shown or hidden"
-msgstr "Când selecția este finalizată și tasta «Control» este încă apăsată, meniul contextual pentru acțiunile potrivite va fi afișat sau ascuns"
+"When the selection is done and the Control key is still pressed down, "
+"matched actions will be enabled or disabled"
+msgstr "După finalizarea selecției, dacă tasta Control rămâne apăsată, acțiunile corespunzătoare vor fi activate sau dezactivate"
 
-#: panel-plugin/settings-dialog.ui:390
+#: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
 msgstr "Apăsarea tastei «Ctrl» în timpul selecției:"
 
-#: panel-plugin/settings-dialog.ui:459
+#: panel-plugin/settings-dialog.ui:458
 msgid "Add action"
 msgstr "Adaugă acțiune"
 
-#: panel-plugin/settings-dialog.ui:481
+#: panel-plugin/settings-dialog.ui:480
 msgid "Edit action"
 msgstr "Editează acțiunea"
 
-#: panel-plugin/settings-dialog.ui:503
+#: panel-plugin/settings-dialog.ui:502
 msgid "Delete action"
 msgstr "Șterge acțiunea"
 
-#: panel-plugin/settings-dialog.ui:524
+#: panel-plugin/settings-dialog.ui:523
 msgid "Reset all actions to the system default values"
 msgstr "Restabilește toate acțiunile la valorile implicite ale sistemului"
 
-#: panel-plugin/settings-dialog.ui:571
+#: panel-plugin/settings-dialog.ui:570
 msgid "_Actions"
 msgstr "_Acțiuni"
 
-#: panel-plugin/settings-dialog.ui:594
+#: panel-plugin/settings-dialog.ui:593
 msgid "<b>Remember history</b>"
 msgstr "<b>Memorează istoricul</b>"
 
-#: panel-plugin/settings-dialog.ui:631
+#: panel-plugin/settings-dialog.ui:630
 msgid "Remember last copied _image"
 msgstr "Memorează ultima _imagine copiată"
 
-#: panel-plugin/settings-dialog.ui:635
+#: panel-plugin/settings-dialog.ui:634
 msgid ""
 "If checked, this option allows one to store one image inside the history"
 msgstr "Dacă este bifată, această opțiune permite stocarea unei imagini în cadrul istoricului"
 
-#: panel-plugin/settings-dialog.ui:647
+#: panel-plugin/settings-dialog.ui:646
 msgid "_Reorder history items"
 msgstr "_Reordonează elementele din istoric"
 
-#: panel-plugin/settings-dialog.ui:651
+#: panel-plugin/settings-dialog.ui:650
 msgid ""
 "Push last copied text to the top of the history, useful to reorder old items"
 msgstr "Plasează ultimul text copiat în partea de sus a istoricului, util pentru reordonarea elementelor vechi"
 
-#: panel-plugin/settings-dialog.ui:663
+#: panel-plugin/settings-dialog.ui:662
 msgid "Re_verse history order"
 msgstr "In_versează ordinea istoricului"
 
-#: panel-plugin/settings-dialog.ui:667
+#: panel-plugin/settings-dialog.ui:666
 msgid "Reverse order of the history shown in the menu"
 msgstr "Inversează ordinea istoricului afișat în meniu"
 
-#: panel-plugin/settings-dialog.ui:679
+#: panel-plugin/settings-dialog.ui:678
 msgid "Ignore mouse s_elections"
 msgstr "Ignoră s_elecțiile mouse-ului"
 
-#: panel-plugin/settings-dialog.ui:684
+#: panel-plugin/settings-dialog.ui:683
 msgid ""
 "If checked, the selections won't affect the history except the manual copies"
 msgstr "Dacă este bifată, selecțiile nu vor afecta istoricul, cu excepția copiilor manuale"
 
-#: panel-plugin/settings-dialog.ui:703
+#: panel-plugin/settings-dialog.ui:702
 msgid "Size of the _history:"
 msgstr "Dimensiunea _istoricului:"
 
-#: panel-plugin/settings-dialog.ui:719
+#: panel-plugin/settings-dialog.ui:718
 msgid "5"
 msgstr "5"
 
-#: panel-plugin/settings-dialog.ui:753
+#: panel-plugin/settings-dialog.ui:752
 msgid "H_istory"
 msgstr "_Istoric"
 
-#: panel-plugin/settings-dialog.ui:777
+#: panel-plugin/settings-dialog.ui:776
 msgid "Edit Action"
 msgstr "Editează acțiunea"
 
-#: panel-plugin/settings-dialog.ui:803 panel-plugin/settings-dialog.ui:1298
+#: panel-plugin/settings-dialog.ui:802 panel-plugin/settings-dialog.ui:1313
 msgid "_Cancel"
 msgstr "_Renunță"
 
-#: panel-plugin/settings-dialog.ui:817 panel-plugin/settings-dialog.ui:1312
+#: panel-plugin/settings-dialog.ui:816 panel-plugin/settings-dialog.ui:1327
 msgid "_OK"
 msgstr "_Ok"
 
-#: panel-plugin/settings-dialog.ui:886 panel-plugin/settings-dialog.ui:1114
+#: panel-plugin/settings-dialog.ui:885 panel-plugin/settings-dialog.ui:1129
 msgid "Name:"
 msgstr "Nume:"
 
-#: panel-plugin/settings-dialog.ui:898
+#: panel-plugin/settings-dialog.ui:897
 msgid "Pattern:"
 msgstr "Model:"
 
-#: panel-plugin/settings-dialog.ui:985
+#: panel-plugin/settings-dialog.ui:984
 msgid ""
 "You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
 "commands. The parameter \"\\0\" represents the complete text. The pattern is"
 " always anchored within the special characters ^$"
 msgstr "Puteți utiliza parametrii de substituție „\\1”, „\\2” și așa mai departe în comenzi. Parametrul „\\0” reprezintă textul complet. Modelul este întotdeauna anclat în caracterele speciale ^$"
 
-#: panel-plugin/settings-dialog.ui:1011
+#: panel-plugin/settings-dialog.ui:1010
+msgid "Execute automatically"
+msgstr "Executare automată"
+
+#: panel-plugin/settings-dialog.ui:1015
+msgid ""
+"Check this option to execute all commands of the action automatically, "
+"without showing the popup menu. Use with care: commands will run on any "
+"matching text you select or copy."
+msgstr "Bifați această opțiune pentru a executa automat toate comenzile acțiunii, fără a afișa meniul emergent. Folosiți cu precauție: comenzile se vor executa asupra oricărui text corespunzător pe care îl selectați sau îl copiați."
+
+#: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
 msgstr "Activată la copierea manuală în loc de selecție"
 
-#: panel-plugin/settings-dialog.ui:1016
+#: panel-plugin/settings-dialog.ui:1031
 msgid ""
 "By default the action is triggered by a selection: check this option to "
 "trigger the action when you make a manual copy instead. Note that in this "
 "case, the Control key no longer has any effect."
 msgstr "În mod implicit, acțiunea este declanșată de o selecție: bifați această opțiune pentru a declanșa acțiunea atunci când efectuați o copiere manuală. Rețineți că, în acest caz, tasta «Control» nu mai are niciun efect."
 
-#: panel-plugin/settings-dialog.ui:1033
+#: panel-plugin/settings-dialog.ui:1048
 msgid "<b>Action</b>"
 msgstr "<b>Acțiune</b>"
 
-#: panel-plugin/settings-dialog.ui:1102
+#: panel-plugin/settings-dialog.ui:1117
 msgid "Command:"
 msgstr "Comandă:"
 
-#: panel-plugin/settings-dialog.ui:1243
+#: panel-plugin/settings-dialog.ui:1258
 msgid "<b>Commands</b>"
 msgstr "<b>Comenzi</b>"
 
-#: panel-plugin/settings-dialog.ui:1269
+#: panel-plugin/settings-dialog.ui:1284
 msgid "Type here your custom text, for example a URL, a filename, etc."
 msgstr "Introduceți aici textul dvs. personalizat, de exemplu o adresă URL, un nume de fișier etc."
 
-#: panel-plugin/settings-dialog.ui:1273
+#: panel-plugin/settings-dialog.ui:1288
 msgid "Regular expression"
 msgstr "Expresie regulată"
 
-#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:151
+#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:158
 msgid "_Disable"
 msgstr "_Dezactivează"
 
-#: panel-plugin/actions.c:373
+#: panel-plugin/actions.c:484
 #, c-format
 msgid ""
 "Unable to execute the command \"%s\"\n"
@@ -369,50 +380,50 @@ msgstr "Îl puteți lansa cu comanda «xfce4-clipman»."
 msgid "The Clipboard Manager Daemon is not running."
 msgstr "Demonul de gestionare a clipboard-ului nu rulează."
 
-#: panel-plugin/menu.c:171
+#: panel-plugin/menu.c:179
 msgid "Are you sure you want to clear the history?"
 msgstr "Sunteți sigur că doriți să ștergeți istoricul?"
 
-#: panel-plugin/menu.c:176
+#: panel-plugin/menu.c:184
 msgid "Don't ask again"
 msgstr "Nu mai întreba"
 
-#: panel-plugin/menu.c:224
+#: panel-plugin/menu.c:232
 msgid "Unable to open the Clipman history dialog"
 msgstr "Nu se poate deschide fereastra de dialog a istoricului Clipman"
 
-#: panel-plugin/menu.c:282 panel-plugin/menu.c:539
+#: panel-plugin/menu.c:289 panel-plugin/menu.c:546
 msgid "_Clear history"
 msgstr "Șterge istori_cul"
 
-#: panel-plugin/menu.c:383
+#: panel-plugin/menu.c:390
 msgid "_Clear clipboard"
 msgstr "Șterge clipboard-ul"
 
-#: panel-plugin/menu.c:429
+#: panel-plugin/menu.c:436
 msgid "Could not generate QR-Code."
 msgstr "Nu s-a putut genera codul QR."
 
-#: panel-plugin/menu.c:530
+#: panel-plugin/menu.c:537
 msgid "_Show full history..."
 msgstr "Afișează i_storicul complet..."
 
-#: panel-plugin/menu.c:547
+#: panel-plugin/menu.c:554
 msgid "_Clipman settings..."
 msgstr "Configurări _Clipman"
 
-#: panel-plugin/plugin.c:444
+#: panel-plugin/plugin.c:445
 msgid "Contributors:"
 msgstr "Contribuitori:"
 
-#: panel-plugin/plugin.c:462
+#: panel-plugin/plugin.c:467
 msgid "Clipboard Manager for Xfce"
 msgstr "Gestionar de clipboard pentru Xfce"
 
-#: panel-plugin/plugin.c:470
+#: panel-plugin/plugin.c:474
 msgid "translator-credits"
-msgstr "Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>"
+msgstr "Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024, 2026."
 
-#: panel-plugin/plugin.c:484
+#: panel-plugin/plugin.c:488
 msgid "Unable to open the settings dialog"
 msgstr "Nu s-a putut deschide dialogul cu opțiuni"
