@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:05+0200\n"
+"POT-Creation-Date: 2026-12-03 00:58+0100\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
 "Last-Translator: Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2020-2021,2023-2024\n"
 "Language-Team: Italian (http://app.transifex.com/xfce/xfce-panel-plugins/language/it/)\n"
@@ -27,8 +27,8 @@ msgstr ""
 #: data/appdata/xfce4-clipman.appdata.xml.in:6
 #: panel-plugin/xfce4-clipman-plugin.desktop.in:5
 #: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:4
-#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:120
-#: panel-plugin/plugin.c:107 panel-plugin/plugin.c:460
+#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:125
+#: panel-plugin/plugin.c:108 panel-plugin/plugin.c:465
 msgid "Clipman"
 msgstr "Clipman"
 
@@ -54,63 +54,63 @@ msgstr "Gestore degli appunti"
 msgid "Clipboard Manager Autostart File"
 msgstr "File di avvio automatico del gestore degli appunti"
 
-#: panel-plugin/xfce4-clipman-settings.c:117
+#: panel-plugin/xfce4-clipman-settings.c:123
 msgid "None"
 msgstr "Niente"
 
 #. TRANSLATORS: Keyboard shortcut
-#: panel-plugin/xfce4-clipman-settings.c:119
+#: panel-plugin/xfce4-clipman-settings.c:125
 msgid "Ctrl+V"
 msgstr "Ctrl+V"
 
 #. TRANSLATORS: Keyboard shortcut
-#: panel-plugin/xfce4-clipman-settings.c:121
+#: panel-plugin/xfce4-clipman-settings.c:127
 msgid "Shift+Insert"
 msgstr "Shift+Ins"
 
-#: panel-plugin/xfce4-clipman-settings.c:155
-msgid "shows actions"
-msgstr "mostra azioni"
+#: panel-plugin/xfce4-clipman-settings.c:161
+msgid "enables actions"
+msgstr ""
 
-#: panel-plugin/xfce4-clipman-settings.c:156
-msgid "hides actions"
-msgstr "nascondi azioni"
+#: panel-plugin/xfce4-clipman-settings.c:162
+msgid "disables actions"
+msgstr ""
 
-#: panel-plugin/xfce4-clipman-settings.c:544
+#: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
 msgstr "<b>Ripristina azioni</b>"
 
-#: panel-plugin/xfce4-clipman-settings.c:546
+#: panel-plugin/xfce4-clipman-settings.c:560
 msgid ""
 "Are you sure you want to reset the actions to the system default values?"
 msgstr "Ripristinare davvero le azioni ai valori predefiniti di sistema?"
 
-#: panel-plugin/xfce4-clipman-history.c:259
+#: panel-plugin/xfce4-clipman-history.c:260
 msgid "Enter search phrase here"
 msgstr "Inserire la frase da cercare qui"
 
 #. Insert empty menu item
-#: panel-plugin/xfce4-clipman-history.c:319 panel-plugin/menu.c:361
+#: panel-plugin/xfce4-clipman-history.c:320 panel-plugin/menu.c:368
 msgid "History is empty"
 msgstr "La cronologia è vuota"
 
-#: panel-plugin/xfce4-clipman-history.c:385
+#: panel-plugin/xfce4-clipman-history.c:386
 msgid "_Paste"
 msgstr "_Copia"
 
-#: panel-plugin/xfce4-clipman-history.c:390
+#: panel-plugin/xfce4-clipman-history.c:391
 msgid "_Copy"
 msgstr "_Incolla"
 
-#: panel-plugin/xfce4-clipman-history.c:424
+#: panel-plugin/xfce4-clipman-history.c:425
 msgid "Clipman History"
 msgstr "Cronologia di Clipman"
 
-#: panel-plugin/xfce4-clipman-history.c:432 panel-plugin/settings-dialog.ui:49
+#: panel-plugin/xfce4-clipman-history.c:433 panel-plugin/settings-dialog.ui:49
 msgid "_Help"
 msgstr "_Aiuto"
 
-#: panel-plugin/xfce4-clipman-history.c:436
+#: panel-plugin/xfce4-clipman-history.c:437
 msgid "_Settings"
 msgstr "_Impostazioni"
 
@@ -146,211 +146,222 @@ msgstr "Se selezionato, le selezioni saranno sincronizzate con gli appunti prede
 msgid "_Persist mouse selections"
 msgstr "_Persisti le selezioni del mouse"
 
-#: panel-plugin/settings-dialog.ui:139
+#: panel-plugin/settings-dialog.ui:138
 msgid ""
 "If checked, the primary clipboard (middle-click paste) will persist until "
 "next selection if current selection is lost (e.g. by left-clicking anywhere "
 "in a text area)"
 msgstr "Se selezionato, gli appunti primari (si incolla con il tasto centrale del mouse) saranno persistiti fino alla successiva selezione se l'attuale selezione viene persa (per esempio cliccando con il tasto sinistro in un qualsiasi punto in un'area di testo)"
 
-#: panel-plugin/settings-dialog.ui:151
+#: panel-plugin/settings-dialog.ui:150
 msgid "_QR-Code support"
 msgstr "Supporto ai codici _QR"
 
-#: panel-plugin/settings-dialog.ui:156
+#: panel-plugin/settings-dialog.ui:155
 msgid ""
 "If checked, the menu shows a QR-Code of the currently selected clipboard "
 "entry"
 msgstr "Se selezionato, il menu mostra un codice QR della voce degli appunti attualmente scelta"
 
-#: panel-plugin/settings-dialog.ui:170
+#: panel-plugin/settings-dialog.ui:169
 msgid "Automatically paste a selected item from the history"
 msgstr "Incolla automaticamente un elemento dalla cronologia"
 
-#: panel-plugin/settings-dialog.ui:176
+#: panel-plugin/settings-dialog.ui:175
 msgid "_Paste instantly:"
 msgstr "Inco_lla istantaneamente:"
 
-#: panel-plugin/settings-dialog.ui:214
+#: panel-plugin/settings-dialog.ui:213
 msgid "<b>General</b>"
 msgstr "<b>Generale</b>"
 
-#: panel-plugin/settings-dialog.ui:245
+#: panel-plugin/settings-dialog.ui:244
 msgid "P_osition menu at mouse pointer"
 msgstr "_Posiziona il menu al puntatore del mouse"
 
-#: panel-plugin/settings-dialog.ui:249
+#: panel-plugin/settings-dialog.ui:248
 msgid ""
 "Popup the menu at the mouse pointer position: especially useful for the "
 "xfce4-popup-clipman command"
 msgstr "Fa comparire il menu nella posizione del puntatore del mouse: utile soprattutto per il comando xfce4-popup-clipman"
 
-#: panel-plugin/settings-dialog.ui:267
+#: panel-plugin/settings-dialog.ui:266
 msgid "Maximum items:"
 msgstr "Elementi massimi:"
 
-#: panel-plugin/settings-dialog.ui:304
+#: panel-plugin/settings-dialog.ui:303
 msgid "<b>Menu</b>"
 msgstr "<b>Menu</b>"
 
-#: panel-plugin/settings-dialog.ui:321
+#: panel-plugin/settings-dialog.ui:320
 msgid "_Behavior"
 msgstr "_Comportamento"
 
-#: panel-plugin/settings-dialog.ui:343
-msgid "<b>_Enable automatic actions</b>"
-msgstr "<b>Abilita azioni automatich_e</b>"
+#: panel-plugin/settings-dialog.ui:342
+msgid "<b>_Enable custom actions</b>"
+msgstr ""
 
-#: panel-plugin/settings-dialog.ui:358
+#: panel-plugin/settings-dialog.ui:357
 msgid ""
 "If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
 "Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
 msgstr "Se abilitata, i testi degli appunti saranno confrontati con le espressioni regolari ed un menu visualizzerà le azioni possibili.\nAltrimenti il menù apparirà solamente quando si richiama \"xfce4-popup-clipman-actions\" (e una corrispondenza viene trovata)"
 
-#: panel-plugin/settings-dialog.ui:384
+#: panel-plugin/settings-dialog.ui:383
 msgid ""
-"When the selection is done and the Control key is still pressed down, the "
-"popup menu for matched actions will be shown or hidden"
-msgstr "Quando la selezione viene fatta e il tasto Control è ancora premuto, un menù a comparsa per le azioni per le azioni corrispondenti sarà mostrato o nascosto"
+"When the selection is done and the Control key is still pressed down, "
+"matched actions will be enabled or disabled"
+msgstr ""
 
-#: panel-plugin/settings-dialog.ui:390
+#: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
 msgstr "_Premendo Ctrl durante la selezione:"
 
-#: panel-plugin/settings-dialog.ui:459
+#: panel-plugin/settings-dialog.ui:458
 msgid "Add action"
 msgstr "Aggiungi azione"
 
-#: panel-plugin/settings-dialog.ui:481
+#: panel-plugin/settings-dialog.ui:480
 msgid "Edit action"
 msgstr "Modifica azione"
 
-#: panel-plugin/settings-dialog.ui:503
+#: panel-plugin/settings-dialog.ui:502
 msgid "Delete action"
 msgstr "Elimina azione"
 
-#: panel-plugin/settings-dialog.ui:524
+#: panel-plugin/settings-dialog.ui:523
 msgid "Reset all actions to the system default values"
 msgstr "Ripristina le azioni ai valori predefiniti"
 
-#: panel-plugin/settings-dialog.ui:571
+#: panel-plugin/settings-dialog.ui:570
 msgid "_Actions"
 msgstr "_Azioni"
 
-#: panel-plugin/settings-dialog.ui:594
+#: panel-plugin/settings-dialog.ui:593
 msgid "<b>Remember history</b>"
 msgstr "<b>Ricorda cronologia</b>"
 
-#: panel-plugin/settings-dialog.ui:631
+#: panel-plugin/settings-dialog.ui:630
 msgid "Remember last copied _image"
 msgstr "Ricorda l'ultima _immagine copiata"
 
-#: panel-plugin/settings-dialog.ui:635
+#: panel-plugin/settings-dialog.ui:634
 msgid ""
 "If checked, this option allows one to store one image inside the history"
 msgstr "Questa opzione se abilitata consente di memorizzare un'immagine nella cronologia"
 
-#: panel-plugin/settings-dialog.ui:647
+#: panel-plugin/settings-dialog.ui:646
 msgid "_Reorder history items"
 msgstr "_Riordina gli elementi della cronologia"
 
-#: panel-plugin/settings-dialog.ui:651
+#: panel-plugin/settings-dialog.ui:650
 msgid ""
 "Push last copied text to the top of the history, useful to reorder old items"
 msgstr "Sposta l'ultimo testo copiato in cima alla cronologia; utile per riordinare gli elementi"
 
-#: panel-plugin/settings-dialog.ui:663
+#: panel-plugin/settings-dialog.ui:662
 msgid "Re_verse history order"
 msgstr "In_verti l'ordine della cronologia"
 
-#: panel-plugin/settings-dialog.ui:667
+#: panel-plugin/settings-dialog.ui:666
 msgid "Reverse order of the history shown in the menu"
 msgstr "Inverte l'ordine della cronologia mostrata nel menù"
 
-#: panel-plugin/settings-dialog.ui:679
+#: panel-plugin/settings-dialog.ui:678
 msgid "Ignore mouse s_elections"
 msgstr "Ignore s_elezioni del mouse"
 
-#: panel-plugin/settings-dialog.ui:684
+#: panel-plugin/settings-dialog.ui:683
 msgid ""
 "If checked, the selections won't affect the history except the manual copies"
 msgstr "Se abilitata, le selezioni non influenzeranno la cronologia a meno che non vengano copiate manualmente"
 
-#: panel-plugin/settings-dialog.ui:703
+#: panel-plugin/settings-dialog.ui:702
 msgid "Size of the _history:"
 msgstr "Dimensione della _cronologia:"
 
-#: panel-plugin/settings-dialog.ui:719
+#: panel-plugin/settings-dialog.ui:718
 msgid "5"
 msgstr "5"
 
-#: panel-plugin/settings-dialog.ui:753
+#: panel-plugin/settings-dialog.ui:752
 msgid "H_istory"
 msgstr "C_ronologia"
 
-#: panel-plugin/settings-dialog.ui:777
+#: panel-plugin/settings-dialog.ui:776
 msgid "Edit Action"
 msgstr "Modifica azione"
 
-#: panel-plugin/settings-dialog.ui:803 panel-plugin/settings-dialog.ui:1298
+#: panel-plugin/settings-dialog.ui:802 panel-plugin/settings-dialog.ui:1313
 msgid "_Cancel"
 msgstr "_Annulla"
 
-#: panel-plugin/settings-dialog.ui:817 panel-plugin/settings-dialog.ui:1312
+#: panel-plugin/settings-dialog.ui:816 panel-plugin/settings-dialog.ui:1327
 msgid "_OK"
 msgstr "_OK"
 
-#: panel-plugin/settings-dialog.ui:886 panel-plugin/settings-dialog.ui:1114
+#: panel-plugin/settings-dialog.ui:885 panel-plugin/settings-dialog.ui:1129
 msgid "Name:"
 msgstr "Nome:"
 
-#: panel-plugin/settings-dialog.ui:898
+#: panel-plugin/settings-dialog.ui:897
 msgid "Pattern:"
 msgstr "Schema:"
 
-#: panel-plugin/settings-dialog.ui:985
+#: panel-plugin/settings-dialog.ui:984
 msgid ""
 "You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
 "commands. The parameter \"\\0\" represents the complete text. The pattern is"
 " always anchored within the special characters ^$"
 msgstr "Si possono utilizzare nei comandi i parametri di sostituzione \"\\1\", \"\\2\" e così via. Il parametro \"\\0\" rappresenta l'intero testo. Lo schema è sempre ancorato all'interno del carattere speciale ^$"
 
-#: panel-plugin/settings-dialog.ui:1011
+#: panel-plugin/settings-dialog.ui:1010
+msgid "Execute automatically"
+msgstr ""
+
+#: panel-plugin/settings-dialog.ui:1015
+msgid ""
+"Check this option to execute all commands of the action automatically, "
+"without showing the popup menu. Use with care: commands will run on any "
+"matching text you select or copy."
+msgstr ""
+
+#: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
 msgstr "Attiva durante la copia manuale invece che durante la selezione"
 
-#: panel-plugin/settings-dialog.ui:1016
+#: panel-plugin/settings-dialog.ui:1031
 msgid ""
 "By default the action is triggered by a selection: check this option to "
 "trigger the action when you make a manual copy instead. Note that in this "
 "case, the Control key no longer has any effect."
 msgstr "In modo predefinito l'azione è avviata da una selezione: selezionare questa opzione per avviare l'azione quando si effettua invece una copia manuale. Notare che in questo caso il tasto Control non ha più effetto."
 
-#: panel-plugin/settings-dialog.ui:1033
+#: panel-plugin/settings-dialog.ui:1048
 msgid "<b>Action</b>"
 msgstr "<b>Azione</b>"
 
-#: panel-plugin/settings-dialog.ui:1102
+#: panel-plugin/settings-dialog.ui:1117
 msgid "Command:"
 msgstr "Comando:"
 
-#: panel-plugin/settings-dialog.ui:1243
+#: panel-plugin/settings-dialog.ui:1258
 msgid "<b>Commands</b>"
 msgstr "<b>Comandi</b>"
 
-#: panel-plugin/settings-dialog.ui:1269
+#: panel-plugin/settings-dialog.ui:1284
 msgid "Type here your custom text, for example a URL, a filename, etc."
 msgstr "Scrivi qui del testo, per esempio un URL, un nome di file, etc."
 
-#: panel-plugin/settings-dialog.ui:1273
+#: panel-plugin/settings-dialog.ui:1288
 msgid "Regular expression"
 msgstr "Espressione regolare"
 
-#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:151
+#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:158
 msgid "_Disable"
 msgstr "_Disabilita"
 
-#: panel-plugin/actions.c:373
+#: panel-plugin/actions.c:484
 #, c-format
 msgid ""
 "Unable to execute the command \"%s\"\n"
@@ -375,50 +386,50 @@ msgstr "Puoi avviarlo con 'xfce4-clipman'."
 msgid "The Clipboard Manager Daemon is not running."
 msgstr "Il demone del gestore degli appunti non è in esecuzione."
 
-#: panel-plugin/menu.c:171
+#: panel-plugin/menu.c:179
 msgid "Are you sure you want to clear the history?"
 msgstr "Svuotare davvero la cronologia?"
 
-#: panel-plugin/menu.c:176
+#: panel-plugin/menu.c:184
 msgid "Don't ask again"
 msgstr "Non chiedere di nuovo"
 
-#: panel-plugin/menu.c:224
+#: panel-plugin/menu.c:232
 msgid "Unable to open the Clipman history dialog"
 msgstr "Impossibile aprire la finestra cronologia di Clipman"
 
-#: panel-plugin/menu.c:282 panel-plugin/menu.c:539
+#: panel-plugin/menu.c:289 panel-plugin/menu.c:546
 msgid "_Clear history"
 msgstr "Svuota _Cronologia"
 
-#: panel-plugin/menu.c:383
+#: panel-plugin/menu.c:390
 msgid "_Clear clipboard"
 msgstr "_Pulisci appunti"
 
-#: panel-plugin/menu.c:429
+#: panel-plugin/menu.c:436
 msgid "Could not generate QR-Code."
 msgstr "Impossibile generare il codice QR"
 
-#: panel-plugin/menu.c:530
+#: panel-plugin/menu.c:537
 msgid "_Show full history..."
 msgstr "_Mostra la cronologia completa…"
 
-#: panel-plugin/menu.c:547
+#: panel-plugin/menu.c:554
 msgid "_Clipman settings..."
 msgstr "_Impostazioni di Clipman…"
 
-#: panel-plugin/plugin.c:444
+#: panel-plugin/plugin.c:445
 msgid "Contributors:"
 msgstr "Collaboratori:"
 
-#: panel-plugin/plugin.c:462
+#: panel-plugin/plugin.c:467
 msgid "Clipboard Manager for Xfce"
 msgstr "Gestore degli appunti per Xfce"
 
-#: panel-plugin/plugin.c:470
+#: panel-plugin/plugin.c:474
 msgid "translator-credits"
 msgstr "Vincenzo Reale, <smart2128@baslug.org> 2020\nEmanuele Petriglia, <inbox@emanuelepetriglia.me> 2018\nGianluca Foddis\nCristian Marchi, 2014"
 
-#: panel-plugin/plugin.c:484
+#: panel-plugin/plugin.c:488
 msgid "Unable to open the settings dialog"
 msgstr "Impossibile aprire la finestra delle impostazioni"
