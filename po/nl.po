@@ -64,11 +64,11 @@ msgstr "Shift+Insert"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "schakelt acties in"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "schakelt acties uit"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -193,7 +193,7 @@ msgstr "_Gedrag"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "<b>_Aangepaste acties inschakelen</b>"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
@@ -205,7 +205,7 @@ msgstr "Indien aangevinkt, zullen de klembordteksten worden vergeleken met overe
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "Wanneer de selectie is uitgevoerd en de Ctrl-toets nog steeds is ingedrukt, zullen overeenkomstige acties worden ingeschakeld of uitgeschakeld"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
@@ -311,14 +311,14 @@ msgstr "U kunt de vervangingsparameters \"\\1\", \"\\2\" enzovoorts gebruiken in
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "Automatisch uitvoeren"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "Vink deze optie aan om alle opdrachten van de actie automatisch uit te voeren, zonder het opduikmenu te tonen. Wees er voorzichtig mee: opdrachten zullen worden uitgevoerd op elke overeenkomstige tekst die u kiest of kopieert."
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
