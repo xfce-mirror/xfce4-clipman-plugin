@@ -11,14 +11,14 @@
 # No Body, 2022-2023
 # 玉堂白鹤 <yjwork@qq.com>, 2014
 # Cally Mal <zhouxiaobo.500@gmail.com>, 2014
-# 玉堂白鹤 <yjwork@qq.com>, 2015,2020,2023
+# 玉堂白鹤 <yjwork@qq.com>, 2015,2020,2023,2026
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-03 00:58+0100\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
-"Last-Translator: 玉堂白鹤 <yjwork@qq.com>, 2015,2020,2023\n"
+"Last-Translator: 玉堂白鹤 <yjwork@qq.com>, 2015,2020,2023,2026\n"
 "Language-Team: Chinese (China) (http://app.transifex.com/xfce/xfce-panel-plugins/language/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -72,11 +72,11 @@ msgstr "Shift + Ins"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "启用动作"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "禁用动作"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -201,7 +201,7 @@ msgstr "行为(_B)"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "<b>启用自定义动作(_E) </b>"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
@@ -213,7 +213,7 @@ msgstr "如果选中，将尝试使用正则表达式匹配剪贴板文本并在
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "当选择完成且 Control 键仍然被按下时，匹配的动作将被启用或禁用"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
@@ -319,14 +319,14 @@ msgstr "您可以在命令中使用 “\\1”、“\\2” 等替换参数。参�
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "自动执行"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "选择此选项将不显示弹出菜单,自动执行操作的所有命令。请谨慎使用:命令将运行在您选择或复制的任何匹配文本上。"
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
