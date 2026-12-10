@@ -41,7 +41,7 @@ For concrete information on the minimum required versions, check [meson.build](h
 
 From source code repository: 
 
-    % git clone --recurse-submodules https://gitlab.xfce.org/xfce/xfce4-clipman-plugin.git
+    % git clone --recurse-submodules https://gitlab.xfce.org/panel-plugins/xfce4-clipman-plugin.git
     % cd xfce4-clipman-plugin
     % meson setup build
     % meson compile -C build
