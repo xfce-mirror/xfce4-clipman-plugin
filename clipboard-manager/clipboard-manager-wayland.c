@@ -96,6 +96,7 @@ typedef struct _XcpLoadData
   XcpDataType data_type;
   guchar buffer[BUFFER_SIZE + 1];
   gchar *text;
+  GCancellable *cancellable;
 } XcpLoadData;
 
 static const struct wl_registry_listener registry_listener = {
@@ -229,7 +230,9 @@ offer_destroy_load_data (XcpLoadData *load_data)
 {
   zwlr_data_control_offer_v1_destroy (load_data->wl_offer);
   g_free (load_data->text);
-  load_data->manager->cancellables[load_data->clipboard_type] = NULL;
+  if (load_data->manager->cancellables[load_data->clipboard_type] == load_data->cancellable)
+    load_data->manager->cancellables[load_data->clipboard_type] = NULL;
+  g_object_unref (load_data->cancellable);
   g_free (load_data);
 }
 
@@ -308,8 +311,7 @@ offer_request_text (GObject *source_object,
       g_free (load_data->text);
       load_data->text = text;
       g_input_stream_read_async (stream, load_data->buffer, BUFFER_SIZE, G_PRIORITY_DEFAULT,
-                                 load_data->manager->cancellables[load_data->clipboard_type],
-                                 offer_request_text, load_data);
+                                 load_data->cancellable, offer_request_text, load_data);
       return;
     }
 
@@ -388,6 +390,7 @@ offer_request_data (struct zwlr_data_control_offer_v1 *offer,
   load_data->manager = manager;
   load_data->clipboard_type = clipboard_type;
   load_data->data_type = manager->data_type;
+  load_data->cancellable = cancellable;
 
   if (load_data->data_type == DATA_TYPE_TEXT)
     {
@@ -404,7 +407,6 @@ offer_request_data (struct zwlr_data_control_offer_v1 *offer,
     }
 
   g_object_unref (stream);
-  g_object_unref (cancellable);
 
   return TRUE;
 }
