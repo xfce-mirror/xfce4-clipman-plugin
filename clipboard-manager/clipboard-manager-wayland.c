@@ -230,8 +230,12 @@ offer_destroy_load_data (XcpLoadData *load_data)
 {
   zwlr_data_control_offer_v1_destroy (load_data->wl_offer);
   g_free (load_data->text);
+
+  /* the manager's GCancellable might already have been replaced at this point,
+   * if two consecutive offers follow one another in quick succession */
   if (load_data->manager->cancellables[load_data->clipboard_type] == load_data->cancellable)
     load_data->manager->cancellables[load_data->clipboard_type] = NULL;
+
   g_free (load_data);
 }
 
