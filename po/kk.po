@@ -30,7 +30,7 @@ msgstr "Clipman"
 #: panel-plugin/xfce4-clipman-plugin.desktop.in:6
 #: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:5
 msgid "Clipboard manager"
-msgstr "Алмасу буферін басқарушысы"
+msgstr "Алмасу буферінің басқарушысы"
 
 #: data/appdata/xfce4-clipman.appdata.xml.in:10
 msgid ""
@@ -38,19 +38,19 @@ msgid ""
 "application running in the notification area. It keeps a history of text and"
 " images of content copied to the clipboard. It also has a feature to execute"
 " actions on specific text selection by matching them against regexes."
-msgstr "Алмасу буфері басқарушысы Xfce үшін панель плагині және хабарламалар аймағындар орындалатын бөлек жеке қолданба ретінде келеді. Ол алмасу буферіне көшірілген құраманың мәтін және суреттер тарихын сақтайды. Сонымен қатар, ол көрсетілген тұрақты өрнектерге сай келетін мәтін табылған кезде белгіленген әрекетттерді орындай алады."
+msgstr "Алмасу буферінің басқарушысы Xfce панелінің плагині және хабарландыру аймағында жұмыс істейтін дербес қолданба ретінде қолжетімді. Ол алмасу буферіне көшірілген мәтін мен суреттердің тарихын сақтайды. Таңдалған мәтін тұрақты өрнекке сәйкес келсе, тиісті әрекеттерді орындай алады."
 
 #: panel-plugin/xfce4-clipman.desktop.in:5
 msgid "Clipboard Manager"
-msgstr "Алмасу буферін басқарушысы"
+msgstr "Алмасу буферінің басқарушысы"
 
 #: panel-plugin/xfce4-clipman.desktop.in:6
 msgid "Clipboard Manager Autostart File"
-msgstr "Алмасу буферін басқарушысының автоқосылу файлы"
+msgstr "Алмасу буферінің басқарушысын автоматты түрде іске қосу файлы"
 
 #: panel-plugin/xfce4-clipman-settings.c:123
 msgid "None"
-msgstr "Ешнәрсе"
+msgstr "Жоқ"
 
 #. TRANSLATORS: Keyboard shortcut
 #: panel-plugin/xfce4-clipman-settings.c:125
@@ -72,12 +72,12 @@ msgstr "әрекеттерді сөндіреді"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
-msgstr "<b>Әрекеттерді тастау</b>"
+msgstr "<b>Әрекеттерді бастапқы күйге келтіру</b>"
 
 #: panel-plugin/xfce4-clipman-settings.c:560
 msgid ""
 "Are you sure you want to reset the actions to the system default values?"
-msgstr "Әрекеттерді бастапқы мәндерге тастауды шынымен қалайсыз ба?"
+msgstr "Әрекеттерді бастапқы күйге келтіру керек пе?"
 
 #: panel-plugin/xfce4-clipman-history.c:260
 msgid "Enter search phrase here"
@@ -94,7 +94,7 @@ msgstr "Кі_рістіру"
 
 #: panel-plugin/xfce4-clipman-history.c:391
 msgid "_Copy"
-msgstr "_Көшіріп алу"
+msgstr "_Көшіру"
 
 #: panel-plugin/xfce4-clipman-history.c:425
 msgid "Clipman History"
@@ -110,11 +110,11 @@ msgstr "Ба_птаулар"
 
 #: panel-plugin/xfce4-clipman-settings.desktop.in:4
 msgid "Clipboard Manager Settings"
-msgstr "Алмасу буферін басқарушысының баптаулары"
+msgstr "Алмасу буферінің басқарушысы баптаулары"
 
 #: panel-plugin/xfce4-clipman-settings.desktop.in:5
 msgid "Customize your clipboard"
-msgstr "Алмасу буферіңізді баптаңыз"
+msgstr "Алмасу буферін баптау"
 
 #: panel-plugin/settings-dialog.ui:30
 msgid "Clipman Settings"
@@ -134,7 +134,7 @@ msgid ""
 " paste what you select with Ctrl-V. Conversely, manual copies will be synced"
 " with the primary clipboard, so you can paste what you copy with middle-"
 "click."
-msgstr "Егер белгіленсе, таңдаулар әдепкі алмасу буферімен синхрондалады, сондықтан Ctrl-V пернелерімен таңдалған нәрсені кірістіре аласыз. Керісінше, қолмен көшірілгендер негізгі алмасу буферімен синхрондалады, сондықтан ортаңғы батырманы шерту арқылы көшірген нәрсені кірістіре аласыз."
+msgstr "Құсбелгі қойылса, таңдалған мәтін бастапқы алмасу буферіне де түседі. Оны Ctrl-V пернелерімен кірістіруге болады. Қолмен көшірілген мәтін негізгі алмасу буферіне де түседі. Оны тышқанның ортаңғы батырмасымен кірістіруге болады."
 
 #: panel-plugin/settings-dialog.ui:134
 msgid "_Persist mouse selections"
@@ -145,7 +145,7 @@ msgid ""
 "If checked, the primary clipboard (middle-click paste) will persist until "
 "next selection if current selection is lost (e.g. by left-clicking anywhere "
 "in a text area)"
-msgstr "Егер белгіленсе, ағымдағы таңдау жоғалған жағдайда (мысалы, мәтіндік аймақтың кез келген жерін сол жақ батырмамен шерту арқылы), негізгі алмасу буфері (ортаңғы батырмамен кірістіру) келесі таңдауға дейін сақталады"
+msgstr "Құсбелгі қойылса, ағымдағы таңдау жоғалғанда (мысалы, мәтін аймағында сол жақ батырманы шерткенде), негізгі алмасу буферінің мазмұны келесі таңдауға дейін сақталады. Оны ортаңғы батырмамен кірістіруге болады"
 
 #: panel-plugin/settings-dialog.ui:150
 msgid "_QR-Code support"
@@ -159,11 +159,11 @@ msgstr "Белгіленген болса, мәзірде ағымдағы та�
 
 #: panel-plugin/settings-dialog.ui:169
 msgid "Automatically paste a selected item from the history"
-msgstr "Тарихтан таңдалған элементті автокірістіру"
+msgstr "Тарихтан таңдалған элементті автоматты түрде кірістіру"
 
 #: panel-plugin/settings-dialog.ui:175
 msgid "_Paste instantly:"
-msgstr "Л_езде кірістіру:"
+msgstr "Бірден кі_рістіру:"
 
 #: panel-plugin/settings-dialog.ui:213
 msgid "<b>General</b>"
@@ -181,7 +181,7 @@ msgstr "Мәзірді тышқан көрсеткішінің орнында ш
 
 #: panel-plugin/settings-dialog.ui:266
 msgid "Maximum items:"
-msgstr "Максималды нәрселер саны:"
+msgstr "Элементтердің ең көп саны:"
 
 #: panel-plugin/settings-dialog.ui:303
 msgid "<b>Menu</b>"
@@ -189,7 +189,7 @@ msgstr "<b>Мәзір</b>"
 
 #: panel-plugin/settings-dialog.ui:320
 msgid "_Behavior"
-msgstr "_Мінез-құлығы"
+msgstr "Жұмыс тә_ртібі"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
@@ -199,7 +199,7 @@ msgstr "<b>Пайдаланушылық әрекеттерді іск_е қос�
 msgid ""
 "If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
 "Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
-msgstr "Таңдалған болса, алмасу буферінің мәтіндері әрқашан тұрақты өрнектермен салыстырылады және қолжетерлік әрекеттер мәзірде автоматты түрде көрсетіледі.\nБолмаса, мәзір тек \"xfce4-popup-clipman-actions\" шақырылғанда (және сәйкестік табылғанда) көрсетіледі."
+msgstr "Таңдалған болса, алмасу буферінің мәтіндері әрқашан тұрақты өрнектермен салыстырылады және қолжетімді әрекеттер мәзірде автоматты түрде көрсетіледі.\nБолмаса, мәзір тек «xfce4-popup-clipman-actions» шақырылғанда (және сәйкестік табылғанда) көрсетіледі."
 
 #: panel-plugin/settings-dialog.ui:383
 msgid ""
@@ -225,7 +225,7 @@ msgstr "Әрекетті өшіру"
 
 #: panel-plugin/settings-dialog.ui:523
 msgid "Reset all actions to the system default values"
-msgstr "Барлық әрекеттерді бастапқы мәндерге тастау"
+msgstr "Барлық әрекетті жүйенің бастапқы күйіне келтіру"
 
 #: panel-plugin/settings-dialog.ui:570
 msgid "_Actions"
@@ -268,7 +268,7 @@ msgstr "Тышқан _таңдауларын елемеу"
 #: panel-plugin/settings-dialog.ui:683
 msgid ""
 "If checked, the selections won't affect the history except the manual copies"
-msgstr "Таңдалған болса, қолмен ерекшелеуден басқа таңдаулар тарихқа әсер етпейді"
+msgstr "Құсбелгі қойылса, мәтінді таңдау тарихқа әсер етпейді. Тарихта тек қолмен көшірілген мәтін сақталады"
 
 #: panel-plugin/settings-dialog.ui:702
 msgid "Size of the _history:"
@@ -284,7 +284,7 @@ msgstr "Т_арих"
 
 #: panel-plugin/settings-dialog.ui:776
 msgid "Edit Action"
-msgstr "Әрекетті баптау"
+msgstr "Әрекетті түзету"
 
 #: panel-plugin/settings-dialog.ui:802 panel-plugin/settings-dialog.ui:1313
 msgid "_Cancel"
@@ -300,7 +300,7 @@ msgstr "Аты:"
 
 #: panel-plugin/settings-dialog.ui:897
 msgid "Pattern:"
-msgstr "Үлгі:"
+msgstr "Өрнек:"
 
 #: panel-plugin/settings-dialog.ui:984
 msgid ""
@@ -361,16 +361,16 @@ msgid ""
 "Unable to execute the command \"%s\"\n"
 "\n"
 "%s"
-msgstr "\"%s\" командасын жөнелту мүмкін емес\n\n%s"
+msgstr "«%s» командасын орындау мүмкін емес\n\n%s"
 
 #: panel-plugin/common.c:34
 msgid ""
 "Could not start the Clipboard Manager Daemon because it is already running."
-msgstr "Алмасу буфері менеджерінің қызметін іске қосу мүмкін болмады, өйткені ол бұрыннан жұмыс істеп тұр."
+msgstr "Алмасу буфері басқарушысының қызметін іске қосу мүмкін болмады, өйткені ол бұрыннан жұмыс істеп тұр."
 
 #: panel-plugin/common.c:35
 msgid "The Xfce Clipboard Manager is already running."
-msgstr "Xfce алмасу буфері менеджері жұмыс істеп тұр."
+msgstr "Xfce алмасу буферінің басқарушысы іске қосулы."
 
 #: panel-plugin/common.c:42
 msgid "You can launch it with 'xfce4-clipman'."
@@ -378,11 +378,11 @@ msgstr "Оны 'xfce4-clipman' арқылы іске қосуға болады."
 
 #: panel-plugin/common.c:43
 msgid "The Clipboard Manager Daemon is not running."
-msgstr "Алмасу буфері менеджерінің қызметі жұмыс істеп тұрған жоқ."
+msgstr "Алмасу буфері басқарушысының қызметі іске қосылмаған."
 
 #: panel-plugin/menu.c:179
 msgid "Are you sure you want to clear the history?"
-msgstr "Тарихты өшіруді шынымен қалайсыз ба?"
+msgstr "Тарихты тазарту керек пе?"
 
 #: panel-plugin/menu.c:184
 msgid "Don't ask again"
@@ -390,7 +390,7 @@ msgstr "Келесі рет сұрамау"
 
 #: panel-plugin/menu.c:232
 msgid "Unable to open the Clipman history dialog"
-msgstr "Clipman тарихы сұхбат терезесін ашу мүмкін емес"
+msgstr "Clipman тарихының сұхбат терезесін ашу мүмкін емес"
 
 #: panel-plugin/menu.c:289 panel-plugin/menu.c:546
 msgid "_Clear history"
@@ -398,11 +398,11 @@ msgstr "Тарихты та_зарту"
 
 #: panel-plugin/menu.c:390
 msgid "_Clear clipboard"
-msgstr "Алмасу буферін _тазалау"
+msgstr "Алмасу буферін _тазарту"
 
 #: panel-plugin/menu.c:436
 msgid "Could not generate QR-Code."
-msgstr "QR-кодын генерациялау мүмкін емес."
+msgstr "QR-код жасау мүмкін болмады."
 
 #: panel-plugin/menu.c:537
 msgid "_Show full history..."
@@ -414,11 +414,11 @@ msgstr "Clipman _баптаулары..."
 
 #: panel-plugin/plugin.c:445
 msgid "Contributors:"
-msgstr "Үлесін қосқандар:"
+msgstr "Үлес қосушылар:"
 
 #: panel-plugin/plugin.c:467
 msgid "Clipboard Manager for Xfce"
-msgstr "Xfce үшін алмасу буфері басқарушысы"
+msgstr "Xfce алмасу буферінің басқарушысы"
 
 #: panel-plugin/plugin.c:474
 msgid "translator-credits"
@@ -426,4 +426,4 @@ msgstr "Baurzhan Muftakhidinov <baurthefirst@gmail.com>"
 
 #: panel-plugin/plugin.c:488
 msgid "Unable to open the settings dialog"
-msgstr "Баптаулар сұхбат терезесін ашу сәтсіз"
+msgstr "Баптаулар сұхбат терезесін ашу мүмкін емес"
