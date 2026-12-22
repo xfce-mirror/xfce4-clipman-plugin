@@ -1,3 +1,65 @@
+1.7.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- wayland: Do not reset a GCancellable pointer while it is in use
+- Fix previous commit
+- Add git command to clone submodules in README
+- Implement automatic actions without menu popping up
+- wayland: Handle persistence as on X11
+- Use xfce_panel_gtk_show_about_dialog if available
+- gobject-linter: Fix strcmp_explicit_comparison
+- tray-icon: Track icon theme change
+- settings: Make sure not to show persistent selection checkbox on 
+wayland
+- wayland: Fix selection cleared in other plugin text entry
+- status-icon: Fix themed icon lookup
+- Leave default label for about dialog website
+- gobject-linter: Fix use_clear_functions
+- history-dialog: Fix string leak in clipman_history_visible_func
+- gcc-analyzer: Update false positive file after gcc version bump
+- Do not compare gboolean to TRUE or FALSE
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix ignoredReturnValue
+- cppcheck: Fix shadowFunction
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix missing_autoptr_cleanup
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix signal_canonical_name
+- gobject-linter: Fix strcmp_explicit_comparison
+- build: Bump min required versions and remove dead code
+- Add missing chain up to parent class
+- Use GApplication instead of GtkApplication in the panel plugin
+- actions: Block file monitoring from settings dialog
+- I18n: Update po/LINGUAS list
+- actions: Save changes after closing action dialog if necessary
+- actions: Use same regex definition for test dialog and real world
+- actions: Match multiline text
+- actions: Do not match empty string
+- I18n: Update po/LINGUAS list
+- Remove arbitrary limit for history size
+- Set application name only for status icon
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- history: Don't let GtkLabel ellipisze text preview in menu items
+- Reference meson.build instead of configure.ac.in in the README
+- history: Don't ellipsize text preview
+- history-dialog: Don't save on quit
+- history-dialog: Don't set unused function argument
+- history-dialog: Fix leak on GtkTreePath
+- Remove also #include <config.h>
+- Remove autotools build
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Albanian, Armenian (Armenia), Basque, Belarusian, Bulgarian, Catalan,
+  Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish, Dutch,
+  Eastern Armenian, English (Australia), English (Canada), English
+  (United Kingdom), Estonian, Finnish, French, Galician, Georgian,
+  German, Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Occitan (post 1500), Polish, Portuguese, Portuguese
+  (Brazil), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish,
+  Swedish, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 1.7.0 (2025-05-19)
 =====
 Meson has been added as a build system in this release, and the
