@@ -66,11 +66,11 @@ msgstr "Shift+Insert"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "omogoči dejanja"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "onemogoči dejanja"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -195,7 +195,7 @@ msgstr "O_bnašanje"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "<b>_Vklopi dejanja po meri</b>"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
@@ -207,7 +207,7 @@ msgstr "Če je označeno, bo tekst na odložišču primerjan z regularnimi izraz
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "Če je označevanje zaključeno in je tipka Ctrl še vedno pritisnjena, bodo ujemajoča se dejanja omogočena ali onemogočena"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
@@ -309,18 +309,18 @@ msgid ""
 "You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
 "commands. The parameter \"\\0\" represents the complete text. The pattern is"
 " always anchored within the special characters ^$"
-msgstr "V ukazih lahko uporabite nadomestne parametre \"\\1¸\", \"\\2\" in tako dalje. Parameter \"\\0\" predstavlja celoten tekst. Vzorec je vedno zasidran med posebnima znakoma ^$"
+msgstr "V ukazih lahko uporabite nadomestne parametre \"\\1\", \"\\2\" in tako dalje. Parameter \"\\0\" predstavlja celoten tekst. Vzorec je vedno zasidran med posebnima znakoma ^$"
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "Izvedi samodejno"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "Označite to možnost, da se vsi ukazi dejanja izvedejo samodejno, brez prikaza menija. Uporabljajte previdno: ukazi se bodo izvedli na vsakem ujemajočem se besedilu, ki ga izberete ali kopirate."
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
@@ -412,7 +412,7 @@ msgstr "Prikaži _vso zgodovino ..."
 
 #: panel-plugin/menu.c:554
 msgid "_Clipman settings..."
-msgstr "Nastvaitve upravljanika odložiš_ča ..."
+msgstr "Nastavitve upravljalnika odložiš_ča ..."
 
 #: panel-plugin/plugin.c:445
 msgid "Contributors:"
