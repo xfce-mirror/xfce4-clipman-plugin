@@ -8,10 +8,11 @@
 # Ápo. <apostolos.papadimitriu@gmail.com>, 2017
 # ebal <ebalaskas@ebalaskas.gr>, 2008
 # Efstathios Iosifidis <eiosifidis@gmail.com>, 2015
+# Efstathios Iosifidis <eiosifidis@gmail.com>, 2015
 # Efstathios Iosifidis <iosifidis@opensuse.org>, 2012
 # ebal <ebalaskas@ebalaskas.gr>, 2008
 # Ioannis LM, 2025
-# Ioannis LM, 2025
+# Ioannis LM, 2025-2026
 # Στέργιος Γέμελας <sgemelas@protonmail.com>, 2021
 msgid ""
 msgstr ""
@@ -19,7 +20,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-03 00:58+0100\n"
 "PO-Revision-Date: 2013-07-03 18:52+0000\n"
-"Last-Translator: Στέργιος Γέμελας <sgemelas@protonmail.com>, 2021\n"
+"Last-Translator: Ioannis LM, 2025-2026\n"
 "Language-Team: Greek (http://app.transifex.com/xfce/xfce-panel-plugins/language/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -47,7 +48,7 @@ msgid ""
 "application running in the notification area. It keeps a history of text and"
 " images of content copied to the clipboard. It also has a feature to execute"
 " actions on specific text selection by matching them against regexes."
-msgstr "Ο διαχειριστής προχείρου παρέχεται ως πρόσθετο στο ταμπλό του Xfce και λειτουργεί σαν αυτόνομη εφαρμογή στην περιοχή ειδοποιήσεων. Διατηρεί το ιστορικό κειμένου και εικόνων που έχουν αντιγραφεί στο πρόχειρο. Διαθέτει επίσης δυνατότητα εκτέλεσης ενεργειών σε συγκεκριμένη επιλογή του κειμένου και την αντιστοίχισή τους με κανονικές εκφράσεις."
+msgstr "Ο διαχειριστής προχείρου παρέχεται ως πρόσθετο στο ταμπλό του Xfce και λειτουργεί σαν αυτόνομη εφαρμογή στην περιοχή ειδοποιήσεων. Διατηρεί το ιστορικό κειμένου και εικόνων που έχουν αντιγραφεί στο πρόχειρο. Διαθέτει επίσης δυνατότητα εκτέλεσης ενεργειών σε συγκεκριμένη επιλογή του κειμένου και την αντιστοίχιση τους με κανονικές εκφράσεις."
 
 #: panel-plugin/xfce4-clipman.desktop.in:5
 msgid "Clipboard Manager"
@@ -55,7 +56,7 @@ msgstr "Διαχειριστής προχείρου"
 
 #: panel-plugin/xfce4-clipman.desktop.in:6
 msgid "Clipboard Manager Autostart File"
-msgstr "Αρχείο αυτόματης εκκίνησης διαχειριστή προχείρου"
+msgstr "Αυτόματη εκκίνηση αρχείου του διαχειριστή προχείρου"
 
 #: panel-plugin/xfce4-clipman-settings.c:123
 msgid "None"
@@ -73,11 +74,11 @@ msgstr "Shift+Insert"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "ενεργοποιημένες ενέργειες"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "απενεργοποιημένες ενέργειες"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -135,7 +136,7 @@ msgstr "_Κλείσιμο"
 
 #: panel-plugin/settings-dialog.ui:117
 msgid "Sync mouse _selections"
-msgstr "_Συγχρονισμός επιλογών στο ποντίκι"
+msgstr "_Συγχρονισμός των επιλογών ποντικιού"
 
 #: panel-plugin/settings-dialog.ui:122
 msgid ""
@@ -143,18 +144,18 @@ msgid ""
 " paste what you select with Ctrl-V. Conversely, manual copies will be synced"
 " with the primary clipboard, so you can paste what you copy with middle-"
 "click."
-msgstr "Αν το επιλέξετε, οι επιλογές σας θα συγχρονιστούν με τη προεπιλογή στο πρόχειρο, για να μπορείτε να επικολλήσετε αυτό που επιλέγετε με Ctrl-V. Αντίθετα, οι αντιγραφές σας θα συγχρονιστούν με το πρώτο στο πρόχειρο, για να μπορείτε να επικολλήσετε αυτό που αντιγράφετε με μεσαίο κλικ."
+msgstr "Αν το επιλέξετε, οι επιλογές θα συγχρονίζονται με όλο το περιεχόμενο του προχείρου, για να μπορείτε να επικολλήσετε ό,τι επιλέξετε με Ctrl-V. Αντίθετα, θα συγχρονίζεται το πρώτο στο πρόχειρο, για να μπορείτε να το επικολλήσετε με μεσαίο κλικ."
 
 #: panel-plugin/settings-dialog.ui:134
 msgid "_Persist mouse selections"
-msgstr "_Παραμονή επιλογών στο ποντίκι"
+msgstr "_Παραμονή των επιλογών στο ποντίκι"
 
 #: panel-plugin/settings-dialog.ui:138
 msgid ""
 "If checked, the primary clipboard (middle-click paste) will persist until "
 "next selection if current selection is lost (e.g. by left-clicking anywhere "
 "in a text area)"
-msgstr "Αν το επιλέξετε, το πρόχειρο (επικόλληση με μεσαίο κλικ) θα παραμείνει μέχρι την επόμενη επιλογή, εάν χαθεί η τρέχουσα (π.χ. κάνοντας αριστερό κλικ οπουδήποτε σε μια περιοχή του κειμένου)"
+msgstr "Αν το επιλέξετε, το περιεχόμενο του προχείρου (επικόλληση με μεσαίο κλικ) θα παραμείνει μέχρι την επόμενη επιλογή, σε περίπτωση που χαθεί η τρέχουσα (π.χ. κάνοντας αριστερό κλικ οπουδήποτε σε μια περιοχή του κειμένου)"
 
 #: panel-plugin/settings-dialog.ui:150
 msgid "_QR-Code support"
@@ -168,7 +169,7 @@ msgstr "Αν το επιλέξετε, το μενού εμφανίζει το κ
 
 #: panel-plugin/settings-dialog.ui:169
 msgid "Automatically paste a selected item from the history"
-msgstr "Αυτόματη επικόλληση του επιλεγμένου στοιχείου από το ιστορικό"
+msgstr "Αυτόματη επικόλληση του επιλεγμένου από το ιστορικό"
 
 #: panel-plugin/settings-dialog.ui:175
 msgid "_Paste instantly:"
@@ -190,7 +191,7 @@ msgstr "Αναδυόμενο μενού στο δείκτη του ποντικ�
 
 #: panel-plugin/settings-dialog.ui:266
 msgid "Maximum items:"
-msgstr "Μέγιστος αριθμός στοιχείων:"
+msgstr "Μέγιστος αριθμός περιεχομένων:"
 
 #: panel-plugin/settings-dialog.ui:303
 msgid "<b>Menu</b>"
@@ -202,35 +203,35 @@ msgstr "Σ_υμπεριφορά"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "_Ενεργοποίηση ενεργειών"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
 "If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
 "Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
-msgstr "Αν το επιλέξετε, τα κείμενα του προχείρου θα συγκρίνονται με κανονικές εκφράσεις και θα εμφανίζεται ένα μενού με τις πιθανές ενέργειες.\nΔιαφορετικά, το μενού θα εμφανίζεται μόνο όταν καλείται το \"xfce4-popup-clipman-actions\" (και βρέθηκε κάτι που ταιριάζει)."
+msgstr "Αν το επιλέξετε, τα κείμενα του προχείρου θα συγκρίνονται με κανονικές εκφράσεις και θα εμφανίζεται ένα μενού με τις πιθανές ενέργειες.\nΔιαφορετικά, το μενού θα εμφανίζεται μόνο όταν καλείται το \"xfce4-popup-clipman-actions\" (και βρέθηκε κάτι που να ταιριάζει)."
 
 #: panel-plugin/settings-dialog.ui:383
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "Όταν ολοκληρωθεί η επιλογή και το πλήκτρο Control παραμένει πατημένο, οι κατάλληλες ενέργειες θα ενεργοποιηθούν ή θα απενεργοποιηθούν"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
-msgstr "_Πατώντας Ctrl κατά τη διάρκεια της επιλογής:"
+msgstr "_Πατώντας Ctrl κατά τη διάρκεια επιλογής:"
 
 #: panel-plugin/settings-dialog.ui:458
 msgid "Add action"
-msgstr "Προσθήκη ενέργειας"
+msgstr "Προσθήκη"
 
 #: panel-plugin/settings-dialog.ui:480
 msgid "Edit action"
-msgstr "Επεξεργασία ενέργειας"
+msgstr "Επεξεργασία"
 
 #: panel-plugin/settings-dialog.ui:502
 msgid "Delete action"
-msgstr "Διαγραφή ενέργειας"
+msgstr "Διαγραφή"
 
 #: panel-plugin/settings-dialog.ui:523
 msgid "Reset all actions to the system default values"
@@ -246,12 +247,12 @@ msgstr "<b>Αποθήκευση ιστορικού</b>"
 
 #: panel-plugin/settings-dialog.ui:630
 msgid "Remember last copied _image"
-msgstr "Αποθήκευση τελευταίας αντιγραμμένης _εικόνας"
+msgstr "Αποθήκευση της τελευταίας αντιγραμμένης _εικόνας"
 
 #: panel-plugin/settings-dialog.ui:634
 msgid ""
 "If checked, this option allows one to store one image inside the history"
-msgstr "Αν το επιλέξετε, επιτρέπει την αποθήκευση εικόνας στο ιστορικό"
+msgstr "Αν το επιλέξετε, επιτρέπεται η αποθήκευση της εικόνας στο ιστορικό"
 
 #: panel-plugin/settings-dialog.ui:646
 msgid "_Reorder history items"
@@ -260,7 +261,7 @@ msgstr "_Αναταδιάταξη ιστορικού"
 #: panel-plugin/settings-dialog.ui:650
 msgid ""
 "Push last copied text to the top of the history, useful to reorder old items"
-msgstr "Μετακίνηση του τελευταίου κειμένου που έχετε αντιγράψει στην κορυφή του ιστορικού, χρήσιμο για την αναδιάταξη παλαιών εγγραφών"
+msgstr "Μετακίνηση του τελευταίου κειμένου στην κορυφή του ιστορικού, χρήσιμο για την αναδιάταξη παλαιών εγγραφών"
 
 #: panel-plugin/settings-dialog.ui:662
 msgid "Re_verse history order"
@@ -272,12 +273,12 @@ msgstr "Εμφάνιση του ιστορικού με αντίστροφη σ�
 
 #: panel-plugin/settings-dialog.ui:678
 msgid "Ignore mouse s_elections"
-msgstr "Α_γνόηση των επιλογών του ποντικιού"
+msgstr "Πα_ράβλεψη επιλογών με το ποντίκι"
 
 #: panel-plugin/settings-dialog.ui:683
 msgid ""
 "If checked, the selections won't affect the history except the manual copies"
-msgstr "Αν το επιλέξετε, οι επιλογές δεν επηρεάζουν το ιστορικό εκτός από τις προσωπικές σας αντιγραφές"
+msgstr "Αν το επιλέξετε, οι επιλογές δεν θα επηρεάσουν το ιστορικό, εκτός από τις χειροκίνητες αντιγραφές"
 
 #: panel-plugin/settings-dialog.ui:702
 msgid "Size of the _history:"
@@ -316,29 +317,29 @@ msgid ""
 "You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
 "commands. The parameter \"\\0\" represents the complete text. The pattern is"
 " always anchored within the special characters ^$"
-msgstr "Μπορείτε στις εντολές να χρησιμοποιήσετε τις παραμέτρους αντικατάστασης \"\\1\", \"\\2\" κλπ. Η παράμετρος \"\\0\" αναπαριστά το πλήρες κείμενο. Το μοτίβο βρίσκεται πάντα ανάμεσα στους ειδικούς χαρακτήρες ^$"
+msgstr "Στις εντολές μπορείτε να χρησιμοποιήσετε τις παραμέτρους αντικατάστασης \"\\1\", \"\\2\" κλπ. Η παράμετρος \"\\0\" αντιστοιχεί στο πλήρες κείμενο. Το μοτίβο βρίσκεται πάντα εντός των ειδικών χαρακτήρων ^$"
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "Αυτόματη εκτέλεση"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "Επιλέξτε το, για να εκτελεστούν αυτόματα όλες οι εντολές της ενέργειας χωρίς να εμφανιστεί το αναδυόμενο μενού. Χρησιμοποιήστε το με προσοχή: οι εντολές θα εκτελεστούν σε οποιοδήποτε κείμενο επιλέγετε ή αντιγράφετε και ταιριάζει."
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
-msgstr "Ενεργοποίηση προσωπικής αντιγραφής αντί για επιλογή"
+msgstr "Ενεργοποίηση και στη χειροκίνητη αντιγραφή"
 
 #: panel-plugin/settings-dialog.ui:1031
 msgid ""
 "By default the action is triggered by a selection: check this option to "
 "trigger the action when you make a manual copy instead. Note that in this "
 "case, the Control key no longer has any effect."
-msgstr "Από προεπιλογή, η ενέργεια ενεργοποιείται μόνο με την επιλογή: επιλέξτε το για να ενεργοποιείται και όταν αντιγράφετε. Σημειώστε ότι, σε αυτή τη περίπτωση το πλήκτρο Control δεν έχει καμία επίδραση."
+msgstr "Από προεπιλογή, η ενέργεια ενεργοποιείται μόνο στην επιλογή: επιλέξτε το για να ενεργοποιείται και όταν αντιγράφετε χειροκίνητα. Σημειώστε ότι, σ' αυτή τη περίπτωση το πλήκτρο Control δεν έχει καμία επίδραση."
 
 #: panel-plugin/settings-dialog.ui:1048
 msgid "<b>Action</b>"
@@ -375,11 +376,11 @@ msgstr "Αδυναμία εκτέλεσης της εντολής \"%s\"\n\n%s"
 #: panel-plugin/common.c:34
 msgid ""
 "Could not start the Clipboard Manager Daemon because it is already running."
-msgstr "Η υπηρεσία διαχείρισης του προχείρου δεν μπόρεσε να ξεκινήσει επειδή είναι ήδη σε λειτουργία."
+msgstr "Η υπηρεσία του διαχειριστή προχείρου δεν ξεκίνησε, είναι σε λειτουργία."
 
 #: panel-plugin/common.c:35
 msgid "The Xfce Clipboard Manager is already running."
-msgstr "Ο διαχειριστής προχείρου του Xfce είναι ήδη σε λειτουργία."
+msgstr "Ο διαχειριστής προχείρου του Xfce είναι σε λειτουργία."
 
 #: panel-plugin/common.c:42
 msgid "You can launch it with 'xfce4-clipman'."
@@ -387,7 +388,7 @@ msgstr "Μπορείτε να το ξεκινήσετε με 'xfce4-clipman'."
 
 #: panel-plugin/common.c:43
 msgid "The Clipboard Manager Daemon is not running."
-msgstr "Η υπηρεσία διαχείρισης προχείρου δεν είναι σε λειτουργία."
+msgstr "Η υπηρεσία του διαχειριστή προχείρου δεν είναι σε λειτουργία."
 
 #: panel-plugin/menu.c:179
 msgid "Are you sure you want to clear the history?"
