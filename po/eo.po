@@ -1,0 +1,430 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-clipman-plugin package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-03 00:58+0100\n"
+"PO-Revision-Date: 2013-07-03 18:52+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-panel-plugins/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/appdata/xfce4-clipman.appdata.xml.in:6
+#: panel-plugin/xfce4-clipman-plugin.desktop.in:5
+#: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:4
+#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:125
+#: panel-plugin/plugin.c:108 panel-plugin/plugin.c:465
+msgid "Clipman"
+msgstr "Clipman"
+
+#: data/appdata/xfce4-clipman.appdata.xml.in:7
+#: panel-plugin/xfce4-clipman-plugin.desktop.in:6
+#: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:5
+msgid "Clipboard manager"
+msgstr "Tonduja administrilo"
+
+#: data/appdata/xfce4-clipman.appdata.xml.in:10
+msgid ""
+"Clipboard Manager provided as a panel plugin for Xfce and as a standalone "
+"application running in the notification area. It keeps a history of text and"
+" images of content copied to the clipboard. It also has a feature to execute"
+" actions on specific text selection by matching them against regexes."
+msgstr "Tonduja administrilo provizata kiel panela kromprogramo por Xfce kaj kiel memstara aplikaĵo rulanta en la sciiga areo. Ĝi konservas historion de tekstoj kaj bildoj kopiitaj al la tondujo. Ĝi ankaŭ povas plenumi agojn pri specifaj elektitaj tekstoj, komparante ilin kun regulaj esprimoj."
+
+#: panel-plugin/xfce4-clipman.desktop.in:5
+msgid "Clipboard Manager"
+msgstr "Tonduja administrilo"
+
+#: panel-plugin/xfce4-clipman.desktop.in:6
+msgid "Clipboard Manager Autostart File"
+msgstr "Aŭtomata starta dosiero de la tonduja administrilo"
+
+#: panel-plugin/xfce4-clipman-settings.c:123
+msgid "None"
+msgstr "Nenio"
+
+#. TRANSLATORS: Keyboard shortcut
+#: panel-plugin/xfce4-clipman-settings.c:125
+msgid "Ctrl+V"
+msgstr "Stir+V"
+
+#. TRANSLATORS: Keyboard shortcut
+#: panel-plugin/xfce4-clipman-settings.c:127
+msgid "Shift+Insert"
+msgstr "Majuskliga+Insert"
+
+#: panel-plugin/xfce4-clipman-settings.c:161
+msgid "enables actions"
+msgstr "ŝaltas agojn"
+
+#: panel-plugin/xfce4-clipman-settings.c:162
+msgid "disables actions"
+msgstr "malŝaltas agojn"
+
+#: panel-plugin/xfce4-clipman-settings.c:558
+msgid "<b>Reset actions</b>"
+msgstr "<b>Restarigi agojn</b>"
+
+#: panel-plugin/xfce4-clipman-settings.c:560
+msgid ""
+"Are you sure you want to reset the actions to the system default values?"
+msgstr "Ĉu vi certas, ke vi volas restarigi la agojn al la sistemaj defaŭltaj valoroj?"
+
+#: panel-plugin/xfce4-clipman-history.c:260
+msgid "Enter search phrase here"
+msgstr "Enigu la serĉopeton ĉi tie"
+
+#. Insert empty menu item
+#: panel-plugin/xfce4-clipman-history.c:320 panel-plugin/menu.c:368
+msgid "History is empty"
+msgstr "La historio estas malplena"
+
+#: panel-plugin/xfce4-clipman-history.c:386
+msgid "_Paste"
+msgstr "_Alglui"
+
+#: panel-plugin/xfce4-clipman-history.c:391
+msgid "_Copy"
+msgstr "_Kopii"
+
+#: panel-plugin/xfce4-clipman-history.c:425
+msgid "Clipman History"
+msgstr "Historio de Clipman"
+
+#: panel-plugin/xfce4-clipman-history.c:433 panel-plugin/settings-dialog.ui:49
+msgid "_Help"
+msgstr "_Helpo"
+
+#: panel-plugin/xfce4-clipman-history.c:437
+msgid "_Settings"
+msgstr "_Agordoj"
+
+#: panel-plugin/xfce4-clipman-settings.desktop.in:4
+msgid "Clipboard Manager Settings"
+msgstr "Agordoj de tonduja administrilo"
+
+#: panel-plugin/xfce4-clipman-settings.desktop.in:5
+msgid "Customize your clipboard"
+msgstr "Adapti vian tondujon"
+
+#: panel-plugin/settings-dialog.ui:30
+msgid "Clipman Settings"
+msgstr "Agordoj de Clipman"
+
+#: panel-plugin/settings-dialog.ui:65
+msgid "_Close"
+msgstr "_Fermi"
+
+#: panel-plugin/settings-dialog.ui:117
+msgid "Sync mouse _selections"
+msgstr "Sinkronigi _muselektaĵojn"
+
+#: panel-plugin/settings-dialog.ui:122
+msgid ""
+"If checked, selections will be synced with the default clipboard, so you can"
+" paste what you select with Ctrl-V. Conversely, manual copies will be synced"
+" with the primary clipboard, so you can paste what you copy with middle-"
+"click."
+msgstr "Se elektita, elektaĵoj estos sinkronigataj kun la defaŭlta tondujo, do vi povas alglui per Stir-V tion, kion vi elektas. Inverse, permanaj kopioj estos sinkronigataj kun la ĉefa tondujo, do vi povas alglui per meza klako tion, kion vi kopias."
+
+#: panel-plugin/settings-dialog.ui:134
+msgid "_Persist mouse selections"
+msgstr "_Konservi muselektaĵojn"
+
+#: panel-plugin/settings-dialog.ui:138
+msgid ""
+"If checked, the primary clipboard (middle-click paste) will persist until "
+"next selection if current selection is lost (e.g. by left-clicking anywhere "
+"in a text area)"
+msgstr "Se elektita, la ĉefa tondujo (algluo per meza klako) konserviĝos ĝis la sekva elekto, se la nuna elektaĵo perdiĝas (ekz. per maldekstra klako ie ajn en teksta areo)"
+
+#: panel-plugin/settings-dialog.ui:150
+msgid "_QR-Code support"
+msgstr "Subteno de _QR-kodo"
+
+#: panel-plugin/settings-dialog.ui:155
+msgid ""
+"If checked, the menu shows a QR-Code of the currently selected clipboard "
+"entry"
+msgstr "Se elektita, la menuo montras QR-kodon de la nun elektita ero de la tondujo"
+
+#: panel-plugin/settings-dialog.ui:169
+msgid "Automatically paste a selected item from the history"
+msgstr "Aŭtomate alglui elektitan eron el la historio"
+
+#: panel-plugin/settings-dialog.ui:175
+msgid "_Paste instantly:"
+msgstr "Tuj _alglui:"
+
+#: panel-plugin/settings-dialog.ui:213
+msgid "<b>General</b>"
+msgstr "<b>Ĝenerala</b>"
+
+#: panel-plugin/settings-dialog.ui:244
+msgid "P_osition menu at mouse pointer"
+msgstr "_Meti menuon ĉe la musmontrilo"
+
+#: panel-plugin/settings-dialog.ui:248
+msgid ""
+"Popup the menu at the mouse pointer position: especially useful for the "
+"xfce4-popup-clipman command"
+msgstr "Aperigi la menuon ĉe la pozicio de la musmontrilo: precipe utila por la komando xfce4-popup-clipman"
+
+#: panel-plugin/settings-dialog.ui:266
+msgid "Maximum items:"
+msgstr "Maksimuma nombro da eroj:"
+
+#: panel-plugin/settings-dialog.ui:303
+msgid "<b>Menu</b>"
+msgstr "<b>Menuo</b>"
+
+#: panel-plugin/settings-dialog.ui:320
+msgid "_Behavior"
+msgstr "_Konduto"
+
+#: panel-plugin/settings-dialog.ui:342
+msgid "<b>_Enable custom actions</b>"
+msgstr "<b>Ŝ_alti proprajn agojn</b>"
+
+#: panel-plugin/settings-dialog.ui:357
+msgid ""
+"If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
+"Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
+msgstr "Se elektita, la tekstoj en la tondujo estos komparataj kun regulaj esprimoj kaj menuo aŭtomate montros eblajn agojn.\nAlie la menuo aperos nur, kiam oni vokas \"xfce4-popup-clipman-actions\" (kaj kongruo estis trovita)"
+
+#: panel-plugin/settings-dialog.ui:383
+msgid ""
+"When the selection is done and the Control key is still pressed down, "
+"matched actions will be enabled or disabled"
+msgstr "Kiam la elekto estas farita kaj la stirklavo ankoraŭ estas premata, kongruaj agoj estos ŝaltitaj aŭ malŝaltitaj"
+
+#: panel-plugin/settings-dialog.ui:389
+msgid "_Pressing Ctrl during selection:"
+msgstr "_Premo de Stir dum elektado:"
+
+#: panel-plugin/settings-dialog.ui:458
+msgid "Add action"
+msgstr "Aldoni agon"
+
+#: panel-plugin/settings-dialog.ui:480
+msgid "Edit action"
+msgstr "Redakti agon"
+
+#: panel-plugin/settings-dialog.ui:502
+msgid "Delete action"
+msgstr "Forigi agon"
+
+#: panel-plugin/settings-dialog.ui:523
+msgid "Reset all actions to the system default values"
+msgstr "Restarigi ĉiujn agojn al la sistemaj defaŭltaj valoroj"
+
+#: panel-plugin/settings-dialog.ui:570
+msgid "_Actions"
+msgstr "_Agoj"
+
+#: panel-plugin/settings-dialog.ui:593
+msgid "<b>Remember history</b>"
+msgstr "<b>Memori historion</b>"
+
+#: panel-plugin/settings-dialog.ui:630
+msgid "Remember last copied _image"
+msgstr "Memori la laste kopiitan _bildon"
+
+#: panel-plugin/settings-dialog.ui:634
+msgid ""
+"If checked, this option allows one to store one image inside the history"
+msgstr "Se elektita, ĉi tiu opcio ebligas konservi unu bildon en la historio"
+
+#: panel-plugin/settings-dialog.ui:646
+msgid "_Reorder history items"
+msgstr "_Reordigi erojn de la historio"
+
+#: panel-plugin/settings-dialog.ui:650
+msgid ""
+"Push last copied text to the top of the history, useful to reorder old items"
+msgstr "Meti la laste kopiitan tekston al la supro de la historio; utila por reordigi malnovajn erojn"
+
+#: panel-plugin/settings-dialog.ui:662
+msgid "Re_verse history order"
+msgstr "In_versigi la ordon de la historio"
+
+#: panel-plugin/settings-dialog.ui:666
+msgid "Reverse order of the history shown in the menu"
+msgstr "Inversigi la ordon de la historio montrata en la menuo"
+
+#: panel-plugin/settings-dialog.ui:678
+msgid "Ignore mouse s_elections"
+msgstr "Ignori mus_elektaĵojn"
+
+#: panel-plugin/settings-dialog.ui:683
+msgid ""
+"If checked, the selections won't affect the history except the manual copies"
+msgstr "Se elektita, la elektaĵoj ne influos la historion, krom la permanaj kopioj"
+
+#: panel-plugin/settings-dialog.ui:702
+msgid "Size of the _history:"
+msgstr "Grando de la _historio:"
+
+#: panel-plugin/settings-dialog.ui:718
+msgid "5"
+msgstr "5"
+
+#: panel-plugin/settings-dialog.ui:752
+msgid "H_istory"
+msgstr "H_istorio"
+
+#: panel-plugin/settings-dialog.ui:776
+msgid "Edit Action"
+msgstr "Redakti agon"
+
+#: panel-plugin/settings-dialog.ui:802 panel-plugin/settings-dialog.ui:1313
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: panel-plugin/settings-dialog.ui:816 panel-plugin/settings-dialog.ui:1327
+msgid "_OK"
+msgstr "_Bone"
+
+#: panel-plugin/settings-dialog.ui:885 panel-plugin/settings-dialog.ui:1129
+msgid "Name:"
+msgstr "Nomo:"
+
+#: panel-plugin/settings-dialog.ui:897
+msgid "Pattern:"
+msgstr "Ŝablono:"
+
+#: panel-plugin/settings-dialog.ui:984
+msgid ""
+"You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
+"commands. The parameter \"\\0\" represents the complete text. The pattern is"
+" always anchored within the special characters ^$"
+msgstr "Vi povas uzi la anstataŭigajn parametrojn \"\\1\", \"\\2\" kaj tiel plu en la komandoj. La parametro \"\\0\" reprezentas la plenan tekston. La ŝablono ĉiam estas ankrita inter la specialaj signoj ^$"
+
+#: panel-plugin/settings-dialog.ui:1010
+msgid "Execute automatically"
+msgstr "Plenumi aŭtomate"
+
+#: panel-plugin/settings-dialog.ui:1015
+msgid ""
+"Check this option to execute all commands of the action automatically, "
+"without showing the popup menu. Use with care: commands will run on any "
+"matching text you select or copy."
+msgstr "Elektu ĉi tiun opcion por aŭtomate plenumi ĉiujn komandojn de la ago, sen montri la ŝprucmenuon. Uzu singarde: komandoj ruliĝos pri ĉiu kongrua teksto, kiun vi elektas aŭ kopias."
+
+#: panel-plugin/settings-dialog.ui:1026
+msgid "Activate on manual copy instead of selection"
+msgstr "Aktivigi ĉe permana kopio anstataŭ elekto"
+
+#: panel-plugin/settings-dialog.ui:1031
+msgid ""
+"By default the action is triggered by a selection: check this option to "
+"trigger the action when you make a manual copy instead. Note that in this "
+"case, the Control key no longer has any effect."
+msgstr "Defaŭlte la ago estas ekigata per elekto: elektu ĉi tiun opcion por ekigi la agon anstataŭe, kiam vi permane kopias. Rimarku, ke en ĉi tiu okazo la stirklavo ne plu efikas."
+
+#: panel-plugin/settings-dialog.ui:1048
+msgid "<b>Action</b>"
+msgstr "<b>Ago</b>"
+
+#: panel-plugin/settings-dialog.ui:1117
+msgid "Command:"
+msgstr "Komando:"
+
+#: panel-plugin/settings-dialog.ui:1258
+msgid "<b>Commands</b>"
+msgstr "<b>Komandoj</b>"
+
+#: panel-plugin/settings-dialog.ui:1284
+msgid "Type here your custom text, for example a URL, a filename, etc."
+msgstr "Tajpu ĉi tie vian propran tekston, ekzemple URL, dosiernomon ktp."
+
+#: panel-plugin/settings-dialog.ui:1288
+msgid "Regular expression"
+msgstr "Regula esprimo"
+
+#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:158
+msgid "_Disable"
+msgstr "_Malŝalti"
+
+#: panel-plugin/actions.c:484
+#, c-format
+msgid ""
+"Unable to execute the command \"%s\"\n"
+"\n"
+"%s"
+msgstr "Ne eblas plenumi la komandon \"%s\"\n\n%s"
+
+#: panel-plugin/common.c:34
+msgid ""
+"Could not start the Clipboard Manager Daemon because it is already running."
+msgstr "Ne eblis startigi la demonon de la tonduja administrilo, ĉar ĝi jam rulas."
+
+#: panel-plugin/common.c:35
+msgid "The Xfce Clipboard Manager is already running."
+msgstr "La tonduja administrilo de Xfce jam rulas."
+
+#: panel-plugin/common.c:42
+msgid "You can launch it with 'xfce4-clipman'."
+msgstr "Vi povas lanĉi ĝin per 'xfce4-clipman'."
+
+#: panel-plugin/common.c:43
+msgid "The Clipboard Manager Daemon is not running."
+msgstr "La demono de la tonduja administrilo ne rulas."
+
+#: panel-plugin/menu.c:179
+msgid "Are you sure you want to clear the history?"
+msgstr "Ĉu vi certas, ke vi volas viŝi la historion?"
+
+#: panel-plugin/menu.c:184
+msgid "Don't ask again"
+msgstr "Ne redemandi"
+
+#: panel-plugin/menu.c:232
+msgid "Unable to open the Clipman history dialog"
+msgstr "Ne eblas malfermi la dialogon de la historio de Clipman"
+
+#: panel-plugin/menu.c:289 panel-plugin/menu.c:546
+msgid "_Clear history"
+msgstr "_Viŝi historion"
+
+#: panel-plugin/menu.c:390
+msgid "_Clear clipboard"
+msgstr "Viŝi _tondujon"
+
+#: panel-plugin/menu.c:436
+msgid "Could not generate QR-Code."
+msgstr "Ne eblis generi QR-kodon."
+
+#: panel-plugin/menu.c:537
+msgid "_Show full history..."
+msgstr "_Montri la plenan historion..."
+
+#: panel-plugin/menu.c:554
+msgid "_Clipman settings..."
+msgstr "Agordoj de _Clipman..."
+
+#: panel-plugin/plugin.c:445
+msgid "Contributors:"
+msgstr "Kontribuantoj:"
+
+#: panel-plugin/plugin.c:467
+msgid "Clipboard Manager for Xfce"
+msgstr "Tonduja administrilo por Xfce"
+
+#: panel-plugin/plugin.c:474
+msgid "translator-credits"
+msgstr "Robin van der Vliet <info@robinvandervliet.com>"
+
+#: panel-plugin/plugin.c:488
+msgid "Unable to open the settings dialog"
+msgstr "Ne eblas malfermi la agordan dialogon"
