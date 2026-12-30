@@ -65,11 +65,11 @@ msgstr "Shift+Insert"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "povolí akce"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "zakáže akce"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -194,7 +194,7 @@ msgstr "_Chování"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "<b>_Povolit vlastní akce</b>"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
@@ -206,7 +206,7 @@ msgstr "Pokud je volba zaškrtnuta, text schránky bude otestován na shodu s re
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "Pokud při dokončení výběru stále držíte klávesu Ctrl, akce odpovídající výběru se podle nastavení povolí nebo zakážou"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
@@ -312,14 +312,14 @@ msgstr "V příkazech můžete použít nahrazovací parametry \"\\1\", \"\\2\",
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "Spouštět automaticky"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "Zaškrtnutím této volby se všechny příkazy akce spustí automaticky bez zobrazení kontextové nabídky. Volbu používejte opatrně: příkazy se spustí při každém výběru nebo zkopírování odpovídajícího textu."
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
