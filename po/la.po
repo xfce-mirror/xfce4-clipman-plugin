@@ -1,0 +1,428 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-clipman-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-03 00:58+0100\n"
+"PO-Revision-Date: 2013-07-03 18:52+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/appdata/xfce4-clipman.appdata.xml.in:6
+#: panel-plugin/xfce4-clipman-plugin.desktop.in:5
+#: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:4
+#: panel-plugin/main-panel-plugin.c:86 panel-plugin/main-status-icon.c:125
+#: panel-plugin/plugin.c:108 panel-plugin/plugin.c:465
+msgid "Clipman"
+msgstr "Clipman"
+
+#: data/appdata/xfce4-clipman.appdata.xml.in:7
+#: panel-plugin/xfce4-clipman-plugin.desktop.in:6
+#: panel-plugin/xfce4-clipman-plugin-autostart.desktop.in:5
+msgid "Clipboard manager"
+msgstr "Administrātor latibulī"
+
+#: data/appdata/xfce4-clipman.appdata.xml.in:10
+msgid ""
+"Clipboard Manager provided as a panel plugin for Xfce and as a standalone "
+"application running in the notification area. It keeps a history of text and"
+" images of content copied to the clipboard. It also has a feature to execute"
+" actions on specific text selection by matching them against regexes."
+msgstr "Administrātor latibulī praestō est ut īnsertum tabulae Xfce et ut applicātiō sēparāta quae in āreā nūntiōrum operātur. Servat historiam textuum et imāginum quae in latibulum duplicās. Potest etiam āctiōnēs exsequī sī textus sēlēctus expressiōnī rēgulārī congruit."
+
+#: panel-plugin/xfce4-clipman.desktop.in:5
+msgid "Clipboard Manager"
+msgstr "Administrātor latibulī"
+
+#: panel-plugin/xfce4-clipman.desktop.in:6
+msgid "Clipboard Manager Autostart File"
+msgstr "Plica initiī automāticī administrātōris latibulī"
+
+#: panel-plugin/xfce4-clipman-settings.c:123
+msgid "None"
+msgstr "Nūllum"
+
+#. TRANSLATORS: Keyboard shortcut
+#: panel-plugin/xfce4-clipman-settings.c:125
+msgid "Ctrl+V"
+msgstr "Ctrl+V"
+
+#. TRANSLATORS: Keyboard shortcut
+#: panel-plugin/xfce4-clipman-settings.c:127
+msgid "Shift+Insert"
+msgstr "Shift+Insert"
+
+#: panel-plugin/xfce4-clipman-settings.c:161
+msgid "enables actions"
+msgstr "permittit āctiōnēs"
+
+#: panel-plugin/xfce4-clipman-settings.c:162
+msgid "disables actions"
+msgstr "vetat āctiōnēs"
+
+#: panel-plugin/xfce4-clipman-settings.c:558
+msgid "<b>Reset actions</b>"
+msgstr "<b>Restitue āctiōnēs</b>"
+
+#: panel-plugin/xfce4-clipman-settings.c:560
+msgid ""
+"Are you sure you want to reset the actions to the system default values?"
+msgstr "Vīsne vērē āctiōnēs ad valōrēs systēmatis praedēsignātōs restituere?"
+
+#: panel-plugin/xfce4-clipman-history.c:260
+msgid "Enter search phrase here"
+msgstr "Scrībe hīc verba quaerenda"
+
+#. Insert empty menu item
+#: panel-plugin/xfce4-clipman-history.c:320 panel-plugin/menu.c:368
+msgid "History is empty"
+msgstr "Historia vacua est"
+
+#: panel-plugin/xfce4-clipman-history.c:386
+msgid "_Paste"
+msgstr "_Inclūde"
+
+#: panel-plugin/xfce4-clipman-history.c:391
+msgid "_Copy"
+msgstr "_Duplicā"
+
+#: panel-plugin/xfce4-clipman-history.c:425
+msgid "Clipman History"
+msgstr "Historia Clipman"
+
+#: panel-plugin/xfce4-clipman-history.c:433 panel-plugin/settings-dialog.ui:49
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: panel-plugin/xfce4-clipman-history.c:437
+msgid "_Settings"
+msgstr "_Optiōnēs"
+
+#: panel-plugin/xfce4-clipman-settings.desktop.in:4
+msgid "Clipboard Manager Settings"
+msgstr "Optiōnēs administrātōris latibulī"
+
+#: panel-plugin/xfce4-clipman-settings.desktop.in:5
+msgid "Customize your clipboard"
+msgstr "Mūtā latibulum tuum"
+
+#: panel-plugin/settings-dialog.ui:30
+msgid "Clipman Settings"
+msgstr "Optiōnēs Clipman"
+
+#: panel-plugin/settings-dialog.ui:65
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/settings-dialog.ui:117
+msgid "Sync mouse _selections"
+msgstr "Synchronizā _sēlēctiōnēs mūris"
+
+#: panel-plugin/settings-dialog.ui:122
+msgid ""
+"If checked, selections will be synced with the default clipboard, so you can"
+" paste what you select with Ctrl-V. Conversely, manual copies will be synced"
+" with the primary clipboard, so you can paste what you copy with middle-"
+"click."
+msgstr "Hāc optiōne, sēlēctiōnēs cum latibulō praedēsignātō synchronizantur, ut ea quae sēligis per Ctrl-V inclūdere possīs. Vicissim, ea quae ipse duplicās cum latibulō prīmāriō synchronizantur, ut ea bullā mediā mūris premendā inclūdere possīs."
+
+#: panel-plugin/settings-dialog.ui:134
+msgid "_Persist mouse selections"
+msgstr "_Retinē sēlēctiōnēs mūris"
+
+#: panel-plugin/settings-dialog.ui:138
+msgid ""
+"If checked, the primary clipboard (middle-click paste) will persist until "
+"next selection if current selection is lost (e.g. by left-clicking anywhere "
+"in a text area)"
+msgstr "Hāc optiōne, latibulum prīmārium (inclūde bullā mediā mūris) retinētur usque ad proximam sēlēctiōnem, sī sēlēctiō praesēns amittitur (exemplī grātiā, sī bullam sinistram mūris alicubi in āreā textūs premis)."
+
+#: panel-plugin/settings-dialog.ui:150
+msgid "_QR-Code support"
+msgstr "Ostende cōdicem _QR"
+
+#: panel-plugin/settings-dialog.ui:155
+msgid ""
+"If checked, the menu shows a QR-Code of the currently selected clipboard "
+"entry"
+msgstr "Hāc optiōne, index cōdicem QR reī latibulī nunc sēlēctae ostendit."
+
+#: panel-plugin/settings-dialog.ui:169
+msgid "Automatically paste a selected item from the history"
+msgstr "Sponte inclūde rem ex historiā sēlēctam"
+
+#: panel-plugin/settings-dialog.ui:175
+msgid "_Paste instantly:"
+msgstr "Inclūde s_tatim:"
+
+#: panel-plugin/settings-dialog.ui:213
+msgid "<b>General</b>"
+msgstr "<b>Generālia</b>"
+
+#: panel-plugin/settings-dialog.ui:244
+msgid "P_osition menu at mouse pointer"
+msgstr "Pō_ne indicem ubi cursor mūris est"
+
+#: panel-plugin/settings-dialog.ui:248
+msgid ""
+"Popup the menu at the mouse pointer position: especially useful for the "
+"xfce4-popup-clipman command"
+msgstr "Ostende indicem ubi cursor mūris est: praesertim ūtile prō iussō xfce4-popup-clipman."
+
+#: panel-plugin/settings-dialog.ui:266
+msgid "Maximum items:"
+msgstr "Numerus maximus rērum:"
+
+#: panel-plugin/settings-dialog.ui:303
+msgid "<b>Menu</b>"
+msgstr "<b>Index</b>"
+
+#: panel-plugin/settings-dialog.ui:320
+msgid "_Behavior"
+msgstr "_Mōrēs"
+
+#: panel-plugin/settings-dialog.ui:342
+msgid "<b>_Enable custom actions</b>"
+msgstr "<b>_Permitte āctiōnēs ad arbitrium</b>"
+
+#: panel-plugin/settings-dialog.ui:357
+msgid ""
+"If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
+"Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
+msgstr "Hāc optiōne, textūs latibulī cum expressiōnibus rēgulāribus comparantur et index āctiōnēs possibilēs sponte ostendit.\nAliter index tantum appāret cum iussum \"xfce4-popup-clipman-actions\" exsequeris et textus expressiōnī rēgulārī congruit."
+
+#: panel-plugin/settings-dialog.ui:383
+msgid ""
+"When the selection is done and the Control key is still pressed down, "
+"matched actions will be enabled or disabled"
+msgstr "Cum sēlēctiōnem fēcistī et clāvem Control adhūc premis, āctiōnēs congruentēs permittuntur aut vetantur"
+
+#: panel-plugin/settings-dialog.ui:389
+msgid "_Pressing Ctrl during selection:"
+msgstr "_Pressiō clāvis Ctrl dum sēligis:"
+
+#: panel-plugin/settings-dialog.ui:458
+msgid "Add action"
+msgstr "Adde āctiōnem"
+
+#: panel-plugin/settings-dialog.ui:480
+msgid "Edit action"
+msgstr "Mūtā āctiōnem"
+
+#: panel-plugin/settings-dialog.ui:502
+msgid "Delete action"
+msgstr "Dēlē āctiōnem"
+
+#: panel-plugin/settings-dialog.ui:523
+msgid "Reset all actions to the system default values"
+msgstr "Restitue omnēs āctiōnēs ad valōrēs systēmatis praedēsignātōs"
+
+#: panel-plugin/settings-dialog.ui:570
+msgid "_Actions"
+msgstr "_Āctiōnēs"
+
+#: panel-plugin/settings-dialog.ui:593
+msgid "<b>Remember history</b>"
+msgstr "<b>Servā historiam</b>"
+
+#: panel-plugin/settings-dialog.ui:630
+msgid "Remember last copied _image"
+msgstr "Servā imāginem postrēmō _duplicātam"
+
+#: panel-plugin/settings-dialog.ui:634
+msgid ""
+"If checked, this option allows one to store one image inside the history"
+msgstr "Hāc optiōne ūnam imāginem in historiā servāre potes"
+
+#: panel-plugin/settings-dialog.ui:646
+msgid "_Reorder history items"
+msgstr "Iterum ōrdinā _rēs historiae"
+
+#: panel-plugin/settings-dialog.ui:650
+msgid ""
+"Push last copied text to the top of the history, useful to reorder old items"
+msgstr "Movē textum postrēmō duplicātum ad initium historiae; ūtile ad rēs priōrēs iterum ōrdinandās."
+
+#: panel-plugin/settings-dialog.ui:662
+msgid "Re_verse history order"
+msgstr "In_verte ōrdinem historiae"
+
+#: panel-plugin/settings-dialog.ui:666
+msgid "Reverse order of the history shown in the menu"
+msgstr "Inverte ōrdinem historiae quae in indice ostenditur"
+
+#: panel-plugin/settings-dialog.ui:678
+msgid "Ignore mouse s_elections"
+msgstr "Neglege sē_lēctiōnēs mūris"
+
+#: panel-plugin/settings-dialog.ui:683
+msgid ""
+"If checked, the selections won't affect the history except the manual copies"
+msgstr "Hāc optiōne, sēlēctiōnēs in historiā nōn servantur, nisi eās ipse duplicās."
+
+#: panel-plugin/settings-dialog.ui:702
+msgid "Size of the _history:"
+msgstr "Magnitūdō _historiae:"
+
+#: panel-plugin/settings-dialog.ui:718
+msgid "5"
+msgstr "5"
+
+#: panel-plugin/settings-dialog.ui:752
+msgid "H_istory"
+msgstr "H_istoria"
+
+#: panel-plugin/settings-dialog.ui:776
+msgid "Edit Action"
+msgstr "Mūtā āctiōnem"
+
+#: panel-plugin/settings-dialog.ui:802 panel-plugin/settings-dialog.ui:1313
+msgid "_Cancel"
+msgstr "_Rescinde"
+
+#: panel-plugin/settings-dialog.ui:816 panel-plugin/settings-dialog.ui:1327
+msgid "_OK"
+msgstr "_Satis"
+
+#: panel-plugin/settings-dialog.ui:885 panel-plugin/settings-dialog.ui:1129
+msgid "Name:"
+msgstr "Nōmen:"
+
+#: panel-plugin/settings-dialog.ui:897
+msgid "Pattern:"
+msgstr "Fōrma:"
+
+#: panel-plugin/settings-dialog.ui:984
+msgid ""
+"You can use the substitution parameters \"\\1\", \"\\2\" and so on in the "
+"commands. The parameter \"\\0\" represents the complete text. The pattern is"
+" always anchored within the special characters ^$"
+msgstr "In iussīs parametrīs substitūtiōnis \"\\1\", \"\\2\" et cēterīs ūtī potes. Parametrum \"\\0\" tōtum textum indicat. Expressiō rēgulāris semper inter signa speciālia ^$ pōnitur."
+
+#: panel-plugin/settings-dialog.ui:1010
+msgid "Execute automatically"
+msgstr "Exsequere sponte"
+
+#: panel-plugin/settings-dialog.ui:1015
+msgid ""
+"Check this option to execute all commands of the action automatically, "
+"without showing the popup menu. Use with care: commands will run on any "
+"matching text you select or copy."
+msgstr "Sēlige hanc optiōnem ut systēma omnia iussa āctiōnis sponte exsequātur, neque indicem emergentem ostendat. Cautē ūtere: systēma iussa exsequitur in omnī textū congruente quem sēligis aut duplicās."
+
+#: panel-plugin/settings-dialog.ui:1026
+msgid "Activate on manual copy instead of selection"
+msgstr "Incipe āctiōnem cum textum ipse duplicās, nōn cum sēligis"
+
+#: panel-plugin/settings-dialog.ui:1031
+msgid ""
+"By default the action is triggered by a selection: check this option to "
+"trigger the action when you make a manual copy instead. Note that in this "
+"case, the Control key no longer has any effect."
+msgstr "Ex praedēsignātō, āctiō incipit cum textum sēligis. Sēlige hanc optiōnem ut āctiō incipiat cum textum ipse duplicās. Hāc optiōne, clāvis Control nihil iam efficit."
+
+#: panel-plugin/settings-dialog.ui:1048
+msgid "<b>Action</b>"
+msgstr "<b>Āctiō</b>"
+
+#: panel-plugin/settings-dialog.ui:1117
+msgid "Command:"
+msgstr "Iussum:"
+
+#: panel-plugin/settings-dialog.ui:1258
+msgid "<b>Commands</b>"
+msgstr "<b>Iussa</b>"
+
+#: panel-plugin/settings-dialog.ui:1284
+msgid "Type here your custom text, for example a URL, a filename, etc."
+msgstr "Scrībe hīc textum tuum ad arbitrium, exemplī grātiā URL, nōmen plicae, et cētera."
+
+#: panel-plugin/settings-dialog.ui:1288
+msgid "Regular expression"
+msgstr "Expressiō rēgulāris"
+
+#: panel-plugin/main-panel-plugin.c:120 panel-plugin/main-status-icon.c:158
+msgid "_Disable"
+msgstr "_Vetā"
+
+#: panel-plugin/actions.c:484
+#, c-format
+msgid ""
+"Unable to execute the command \"%s\"\n"
+"\n"
+"%s"
+msgstr "Iussum \"%s\" exsequī nōn potuit\n\n%s"
+
+#: panel-plugin/common.c:34
+msgid ""
+"Could not start the Clipboard Manager Daemon because it is already running."
+msgstr "Daemōnem administrātōris latibulī incipere nōn potuit, quod iam operātur."
+
+#: panel-plugin/common.c:35
+msgid "The Xfce Clipboard Manager is already running."
+msgstr "Administrātor latibulī Xfce iam operātur."
+
+#: panel-plugin/common.c:42
+msgid "You can launch it with 'xfce4-clipman'."
+msgstr "Eum iussō 'xfce4-clipman' incipere potes."
+
+#: panel-plugin/common.c:43
+msgid "The Clipboard Manager Daemon is not running."
+msgstr "Daemōn administrātōris latibulī nōn operātur."
+
+#: panel-plugin/menu.c:179
+msgid "Are you sure you want to clear the history?"
+msgstr "Certusne es? Vīs pūrgāre historiam?"
+
+#: panel-plugin/menu.c:184
+msgid "Don't ask again"
+msgstr "Nōlī iterum rogāre"
+
+#: panel-plugin/menu.c:232
+msgid "Unable to open the Clipman history dialog"
+msgstr "Dialogum historiae Clipman aperīre nōn potuit"
+
+#: panel-plugin/menu.c:289 panel-plugin/menu.c:546
+msgid "_Clear history"
+msgstr "_Pūrgā historiam"
+
+#: panel-plugin/menu.c:390
+msgid "_Clear clipboard"
+msgstr "Pūrgā _latibulum"
+
+#: panel-plugin/menu.c:436
+msgid "Could not generate QR-Code."
+msgstr "Cōdicem QR creāre nōn potuit."
+
+#: panel-plugin/menu.c:537
+msgid "_Show full history..."
+msgstr "_Ostende totam historiam..."
+
+#: panel-plugin/menu.c:554
+msgid "_Clipman settings..."
+msgstr "Optiō_nēs Clipman..."
+
+#: panel-plugin/plugin.c:445
+msgid "Contributors:"
+msgstr "Contribūtōrēs:"
+
+#: panel-plugin/plugin.c:467
+msgid "Clipboard Manager for Xfce"
+msgstr "Administrātor latibulī prō Xfce"
+
+#: panel-plugin/plugin.c:474
+msgid "translator-credits"
+msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
+
+#: panel-plugin/plugin.c:488
+msgid "Unable to open the settings dialog"
+msgstr "Dialogus optiōnum aperīrī nōn potuit"
