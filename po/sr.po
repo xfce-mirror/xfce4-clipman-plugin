@@ -65,11 +65,11 @@ msgstr "Шифт+Убаци"
 
 #: panel-plugin/xfce4-clipman-settings.c:161
 msgid "enables actions"
-msgstr ""
+msgstr "омогући дејства"
 
 #: panel-plugin/xfce4-clipman-settings.c:162
 msgid "disables actions"
-msgstr ""
+msgstr "онемогући дејства"
 
 #: panel-plugin/xfce4-clipman-settings.c:558
 msgid "<b>Reset actions</b>"
@@ -194,19 +194,19 @@ msgstr "_Понашање"
 
 #: panel-plugin/settings-dialog.ui:342
 msgid "<b>_Enable custom actions</b>"
-msgstr ""
+msgstr "<b>_Омогући произвољна дејства</b>"
 
 #: panel-plugin/settings-dialog.ui:357
 msgid ""
 "If checked, the clipboard texts will be matched against regular expressions and a menu will display possible actions automatically.\n"
 "Otherwise the menu will only appear when calling \"xfce4-popup-clipman-actions\" (and a match was found)"
-msgstr "Ако је означено, писмо из оставе исечака ће се поредити са регуларним изразима и изборник ће самостално приказати могућа дејства.\nИначе ће се изборник приказивати само при позивању „xfce4-popup-clipman-actions“, искачућих дејстава оставе исечака (и ако се пронађе поклапање)"
+msgstr "Ако ли је означено, писмо из оставе исечака ће се поредити са регуларним изразима и изборник ће самостално приказати могућа дејства.\nИначе ће се изборник приказивати само при позивању „xfce4-popup-clipman-actions“, искачућих дејстава оставе исечака (и ако се пронађе поклапање)"
 
 #: panel-plugin/settings-dialog.ui:383
 msgid ""
 "When the selection is done and the Control key is still pressed down, "
 "matched actions will be enabled or disabled"
-msgstr ""
+msgstr "Када је означавање готово и дугме контрол је притиснуто, одговарајућа дејства ће бити омогућена или онемогућена"
 
 #: panel-plugin/settings-dialog.ui:389
 msgid "_Pressing Ctrl during selection:"
@@ -312,14 +312,14 @@ msgstr "Можете користити заменске одреднице „\
 
 #: panel-plugin/settings-dialog.ui:1010
 msgid "Execute automatically"
-msgstr ""
+msgstr "Самостално изврши"
 
 #: panel-plugin/settings-dialog.ui:1015
 msgid ""
 "Check this option to execute all commands of the action automatically, "
 "without showing the popup menu. Use with care: commands will run on any "
 "matching text you select or copy."
-msgstr ""
+msgstr "Означите ову могућност ради извршавања свих наредби самостално, без приказивања искачућег изборника. Користите пажљиво: наредбе ће се извршавати над било каквим одговарајућим записом којег сте означили или умножили."
 
 #: panel-plugin/settings-dialog.ui:1026
 msgid "Activate on manual copy instead of selection"
